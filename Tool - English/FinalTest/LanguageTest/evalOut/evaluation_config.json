@@ -1,0 +1,19 @@
+{
+  "models": [
+    "BERTweet_4Class",
+    "BERTweet_Binary"
+  ],
+  "languages": [
+    "English",
+    "Russian",
+    "Arabic",
+    "Polish",
+    "Ukrainian"
+  ],
+  "seed": 42,
+  "max_examples_per_language": null,
+  "source": "C:\\Users\\jklus\\Downloads\\APCSA Code\\GS Official\\Tool - English\\FinalTest\\LanguageTest\\languestTestOutput",
+  "bootstrap_iterations": 2000,
+  "batch_size": 16,
+  "device": "auto"
+}

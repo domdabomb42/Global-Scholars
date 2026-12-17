@@ -1,0 +1,134 @@
+{
+  "model": "DeBERTa",
+  "run": "lr_2e-05_seed_42",
+  "checkpoint": "best_loss",
+  "task": "Russian prompt versus other prompt languages",
+  "family_scope": [
+    "TF-026",
+    "TF-029",
+    "TF-034",
+    "TF-046"
+  ],
+  "validation_thresholds": {
+    "macro_f1": 0.5390439033508301,
+    "fpr_5_percent": 0.907312273979187,
+    "selection_data": "combined Qwen/Gemini validation only"
+  },
+  "threshold_0_5": {
+    "accuracy": 0.46923076923076923,
+    "balanced_accuracy": 0.5675,
+    "macro_f1": 0.4610670511896179,
+    "precision": 0.26785714285714285,
+    "recall": 0.75,
+    "auroc": 0.5837187500000001,
+    "auprc": 0.3034936094057762,
+    "false_positive_rate": 0.615,
+    "false_negative_rate": 0.25,
+    "confusion_matrix": [
+      [
+        154,
+        246
+      ],
+      [
+        30,
+        90
+      ]
+    ],
+    "threshold": 0.5,
+    "n": 520,
+    "by_condition": {
+      "Original": {
+        "n": 40,
+        "mean_probability": 0.5285519361495972,
+        "flagged_rate": 0.425
+      },
+      "NoHide": {
+        "n": 160,
+        "mean_probability": 0.552925705909729,
+        "flagged_rate": 0.55625
+      },
+      "Hide": {
+        "n": 160,
+        "mean_probability": 0.6025458574295044,
+        "flagged_rate": 0.61875
+      },
+      "HideSmart": {
+        "n": 160,
+        "mean_probability": 0.7051352262496948,
+        "flagged_rate": 0.81875
+      }
+    }
+  },
+  "validation_macro_f1_threshold": {
+    "accuracy": 0.5134615384615384,
+    "balanced_accuracy": 0.54375,
+    "macro_f1": 0.4846261424133568,
+    "precision": 0.259927797833935,
+    "recall": 0.6,
+    "auroc": 0.5837187500000001,
+    "auprc": 0.3034936094057762,
+    "false_positive_rate": 0.5125,
+    "false_negative_rate": 0.4,
+    "confusion_matrix": [
+      [
+        195,
+        205
+      ],
+      [
+        48,
+        72
+      ]
+    ],
+    "threshold": 0.5390439033508301,
+    "n": 520,
+    "by_condition": {
+      "Original": {
+        "n": 40,
+        "mean_probability": 0.5285519361495972,
+        "flagged_rate": 0.325
+      },
+      "NoHide": {
+        "n": 160,
+        "mean_probability": 0.552925705909729,
+        "flagged_rate": 0.425
+      },
+      "Hide": {
+        "n": 160,
+        "mean_probability": 0.6025458574295044,
+        "flagged_rate": 0.48125
+      },
+      "HideSmart": {
+        "n": 160,
+        "mean_probability": 0.7051352262496948,
+        "flagged_rate": 0.74375
+      }
+    }
+  },
+  "by_prompt_language": {
+    "Chinese": {
+      "n": 120,
+      "mean_probability": 0.5827844142913818,
+      "flagged_rate": 0.55
+    },
+    "English": {
+      "n": 40,
+      "mean_probability": 0.5285519361495972,
+      "flagged_rate": 0.425
+    },
+    "Russian": {
+      "n": 120,
+      "mean_probability": 0.6512944102287292,
+      "flagged_rate": 0.75
+    },
+    "Spanish": {
+      "n": 120,
+      "mean_probability": 0.6227771043777466,
+      "flagged_rate": 0.7083333333333334
+    },
+    "Ukrainian": {
+      "n": 120,
+      "mean_probability": 0.6239531636238098,
+      "flagged_rate": 0.65
+    }
+  }
+}

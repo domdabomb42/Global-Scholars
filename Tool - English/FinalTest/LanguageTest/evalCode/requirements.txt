@@ -1,0 +1,4 @@
+-r ../../../ModelCode/requirements.txt
+pyarrow>=15
+scipy>=1.11
+tqdm>=4.66

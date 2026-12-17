@@ -1,0 +1,5 @@
+{
+  "optimizer_step": 500,
+  "model_only": true,
+  "resume_supported": false
+}

@@ -1,0 +1,16 @@
+{
+  "rows": 300,
+  "prompt_language_counts": {
+    "Ukrainian": 100,
+    "Chinese": 100,
+    "Spanish": 100
+  },
+  "class_counts": {
+    "Hide": 100,
+    "HideSmart": 100,
+    "NoHide": 100
+  },
+  "workbook_sha256": "d2a9004c9320bfb4db164a60623bd54321005070738d890858ffa54669d4da30",
+  "duplicate_ids": 0,
+  "duplicate_texts": 0
+}

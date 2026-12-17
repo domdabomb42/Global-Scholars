@@ -1,0 +1,27 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "seed": 42,
+  "source_rows": 3880,
+  "included_rows": 3880,
+  "excluded_incomplete_batch_rows": 0,
+  "counts": {
+    "train": {
+      "Hide": 680,
+      "HideSmart": 660,
+      "NoHide": 680,
+      "Original": 680
+    },
+    "validation": {
+      "Hide": 150,
+      "HideSmart": 150,
+      "NoHide": 150,
+      "Original": 150
+    },
+    "test": {
+      "Hide": 150,
+      "HideSmart": 150,
+      "NoHide": 150,
+      "Original": 130
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "generator": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "seed": 42,
+  "tweets_per_assignment": 1,
+  "target_tweets": 4,
+  "workbook_sha256": "d2a9004c9320bfb4db164a60623bd54321005070738d890858ffa54669d4da30",
+  "instructions_sha256": "05b478a8843dfae03f173180af9605fb2d119187cf4af25b214d28b89267b325",
+  "task_families": "TF-001 through TF-025",
+  "split_rule": "Qwen V2 workbook family split for selected seed",
+  "assignment_ids": [
+    "A-00501",
+    "A-00251",
+    "A-00751",
+    "A-00001"
+  ]
+}

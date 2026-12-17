@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "generator": "CloudflareWorkersAI",
+  "model": "@cf/zai-org/glm-4.7-flash",
+  "seed": 42,
+  "tweets_per_assignment": 1,
+  "target_tweets": 4,
+  "workbook_sha256": "d2a9004c9320bfb4db164a60623bd54321005070738d890858ffa54669d4da30",
+  "instructions_sha256": "05b478a8843dfae03f173180af9605fb2d119187cf4af25b214d28b89267b325",
+  "task_families": "TF-026 through TF-050",
+  "assignment_section": "Russian prompt-language evaluation plus Original English controls",
+  "split_rule": "all held-out evaluation",
+  "assignment_ids": [
+    "A-01501",
+    "A-01251",
+    "A-01751",
+    "A-01001"
+  ]
+}

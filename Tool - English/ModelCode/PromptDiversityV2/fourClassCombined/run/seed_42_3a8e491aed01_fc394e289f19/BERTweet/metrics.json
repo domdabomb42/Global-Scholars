@@ -1,0 +1,134 @@
+{
+  "rejection_cutoff": 0.03676622360944748,
+  "cutoff_rule": "5th percentile of true-class probability on known-class validation",
+  "known_four_class": {
+    "n": 5616,
+    "accuracy": 0.46652421652421655,
+    "macro_f1": 0.451836985767259,
+    "classification_report": {
+      "Original": {
+        "precision": 0.5111835973904939,
+        "recall": 0.5507028112449799,
+        "f1-score": 0.5302078298695022,
+        "support": 1992.0
+      },
+      "NoHide": {
+        "precision": 0.36297903109182933,
+        "recall": 0.4141914191419142,
+        "f1-score": 0.38689788053949903,
+        "support": 1212.0
+      },
+      "Hide": {
+        "precision": 0.37058152793614596,
+        "recall": 0.26465798045602607,
+        "f1-score": 0.3087885985748218,
+        "support": 1228.0
+      },
+      "HideSmart": {
+        "precision": 0.5752066115702479,
+        "recall": 0.5878378378378378,
+        "f1-score": 0.581453634085213,
+        "support": 1184.0
+      },
+      "accuracy": 0.46652421652421655,
+      "macro avg": {
+        "precision": 0.45498769199717926,
+        "recall": 0.45434751217018954,
+        "f1-score": 0.451836985767259,
+        "support": 5616.0
+      },
+      "weighted avg": {
+        "precision": 0.4619528233778351,
+        "recall": 0.46652421652421655,
+        "f1-score": 0.4616680431126593,
+        "support": 5616.0
+      }
+    },
+    "by_source": {
+      "Cloudflare": {
+        "n": 640,
+        "accuracy": 0.3890625
+      },
+      "Gemini": {
+        "n": 336,
+        "accuracy": 0.31547619047619047
+      },
+      "Groq": {
+        "n": 640,
+        "accuracy": 0.4234375
+      },
+      "Qwen": {
+        "n": 4000,
+        "accuracy": 0.4985
+      }
+    }
+  },
+  "known_rejection_rate": 0.0,
+  "other_languages": {
+    "n": 510,
+    "rejection_recall": 0.0,
+    "by_source": {
+      "Cloudflare": {
+        "n": 50,
+        "rejection_recall": 0.0
+      },
+      "Gemini": {
+        "n": 50,
+        "rejection_recall": 0.0
+      },
+      "Groq": {
+        "n": 50,
+        "rejection_recall": 0.0
+      },
+      "Qwen": {
+        "n": 360,
+        "rejection_recall": 0.0
+      }
+    }
+  },
+  "five_class_accuracy": 0.42768527587332683,
+  "five_class_confusion": [
+    [
+      1097,
+      439,
+      227,
+      229,
+      0
+    ],
+    [
+      421,
+      502,
+      189,
+      100,
+      0
+    ],
+    [
+      371,
+      347,
+      325,
+      185,
+      0
+    ],
+    [
+      257,
+      95,
+      136,
+      696,
+      0
+    ],
+    [
+      226,
+      100,
+      55,
+      129,
+      0
+    ]
+  ],
+  "confusion_label_order": [
+    "Original",
+    "NoHide",
+    "Hide",
+    "HideSmart",
+    "otherLanguages"
+  ]
+}

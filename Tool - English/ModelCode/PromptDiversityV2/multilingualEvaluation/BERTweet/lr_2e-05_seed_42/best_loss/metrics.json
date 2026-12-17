@@ -1,0 +1,419 @@
+{
+  "model": "BERTweet",
+  "run": "lr_2e-05_seed_42",
+  "checkpoint": "best_loss",
+  "task": "Russian prompt versus all other prompt languages",
+  "positive_label": "is_russian_prompt",
+  "validation_thresholds": {
+    "macro_f1": 0.7891525030136108,
+    "fpr_5_percent": 0.8957052826881409,
+    "selection_data": "primary English validation only"
+  },
+  "threshold_0_5": {
+    "n": 3250,
+    "threshold": 0.5,
+    "accuracy": 0.5935384615384616,
+    "balanced_accuracy": 0.5491333333333334,
+    "macro_f1": 0.5257156410491801,
+    "binary_f1": 0.3463631865413162,
+    "auroc": 0.5583477333333333,
+    "auprc": 0.300115817805148,
+    "precision": 0.2753737214791503,
+    "recall": 0.4666666666666667,
+    "confusion_matrix": [
+      [
+        1579,
+        921
+      ],
+      [
+        400,
+        350
+      ]
+    ],
+    "false_positive_rate": 0.3684,
+    "false_negative_rate": 0.5333333333333333
+  },
+  "validation_macro_f1_threshold": {
+    "n": 3250,
+    "threshold": 0.7891525030136108,
+    "accuracy": 0.728,
+    "balanced_accuracy": 0.5394666666666666,
+    "macro_f1": 0.5386796185347706,
+    "binary_f1": 0.24315068493150685,
+    "auroc": 0.5583477333333333,
+    "auprc": 0.300115817805148,
+    "precision": 0.3397129186602871,
+    "recall": 0.18933333333333333,
+    "confusion_matrix": [
+      [
+        2224,
+        276
+      ],
+      [
+        608,
+        142
+      ]
+    ],
+    "false_positive_rate": 0.1104,
+    "false_negative_rate": 0.8106666666666666
+  },
+  "recall_at_validation_5_percent_fpr": 0.048,
+  "validation_fpr5_threshold_metrics": {
+    "n": 3250,
+    "threshold": 0.8957052826881409,
+    "accuracy": 0.7676923076923077,
+    "balanced_accuracy": 0.5158,
+    "macro_f1": 0.47698755917793845,
+    "binary_f1": 0.08706166868198308,
+    "auroc": 0.5583477333333333,
+    "auprc": 0.300115817805148,
+    "precision": 0.4675324675324675,
+    "recall": 0.048,
+    "confusion_matrix": [
+      [
+        2459,
+        41
+      ],
+      [
+        714,
+        36
+      ]
+    ],
+    "false_positive_rate": 0.0164,
+    "false_negative_rate": 0.952
+  },
+  "breakdowns_at_0_5": {
+    "four_class_label": {
+      "Hide": {
+        "n": 1000,
+        "mean_probability": 0.39957674965634943,
+        "flagged_rate": 0.346,
+        "true_russian_prompt_rate": 0.25
+      },
+      "HideSmart": {
+        "n": 1000,
+        "mean_probability": 0.5821870530359446,
+        "flagged_rate": 0.639,
+        "true_russian_prompt_rate": 0.25
+      },
+      "NoHide": {
+        "n": 1000,
+        "mean_probability": 0.32800589802488683,
+        "flagged_rate": 0.226,
+        "true_russian_prompt_rate": 0.25
+      },
+      "Original": {
+        "n": 250,
+        "mean_probability": 0.32305737790465355,
+        "flagged_rate": 0.24,
+        "true_russian_prompt_rate": 0.0
+      }
+    },
+    "prompt_language": {
+      "Chinese": {
+        "n": 750,
+        "mean_probability": 0.36984574389954405,
+        "flagged_rate": 0.2866666666666667,
+        "true_russian_prompt_rate": 0.0
+      },
+      "English": {
+        "n": 250,
+        "mean_probability": 0.32305737790465355,
+        "flagged_rate": 0.24,
+        "true_russian_prompt_rate": 0.0
+      },
+      "Russian": {
+        "n": 750,
+        "mean_probability": 0.4704137588789066,
+        "flagged_rate": 0.4666666666666667,
+        "true_russian_prompt_rate": 1.0
+      },
+      "Spanish": {
+        "n": 750,
+        "mean_probability": 0.4267710757305225,
+        "flagged_rate": 0.388,
+        "true_russian_prompt_rate": 0.0
+      },
+      "Ukrainian": {
+        "n": 750,
+        "mean_probability": 0.47932902244726816,
+        "flagged_rate": 0.47333333333333333,
+        "true_russian_prompt_rate": 0.0
+      }
+    },
+    "task_family_id": {
+      "TF-026": {
+        "n": 130,
+        "mean_probability": 0.5359898771230991,
+        "flagged_rate": 0.5692307692307692,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-027": {
+        "n": 130,
+        "mean_probability": 0.5652898674974075,
+        "flagged_rate": 0.5615384615384615,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-028": {
+        "n": 130,
+        "mean_probability": 0.2005767998787073,
+        "flagged_rate": 0.09230769230769231,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-029": {
+        "n": 130,
+        "mean_probability": 0.6226833000779152,
+        "flagged_rate": 0.7923076923076923,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-030": {
+        "n": 130,
+        "mean_probability": 0.2607571604160162,
+        "flagged_rate": 0.15384615384615385,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-031": {
+        "n": 130,
+        "mean_probability": 0.4900606701580378,
+        "flagged_rate": 0.49230769230769234,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-032": {
+        "n": 130,
+        "mean_probability": 0.3715821665066939,
+        "flagged_rate": 0.2923076923076923,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-033": {
+        "n": 130,
+        "mean_probability": 0.5952026612483539,
+        "flagged_rate": 0.6615384615384615,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-034": {
+        "n": 130,
+        "mean_probability": 0.22769075528933452,
+        "flagged_rate": 0.08461538461538462,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-035": {
+        "n": 130,
+        "mean_probability": 0.42563721047571074,
+        "flagged_rate": 0.3769230769230769,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-036": {
+        "n": 130,
+        "mean_probability": 0.7402601299377588,
+        "flagged_rate": 0.9153846153846154,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-037": {
+        "n": 130,
+        "mean_probability": 0.5689789524445167,
+        "flagged_rate": 0.5846153846153846,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-038": {
+        "n": 130,
+        "mean_probability": 0.5008225677105097,
+        "flagged_rate": 0.47692307692307695,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-039": {
+        "n": 130,
+        "mean_probability": 0.4479501033631655,
+        "flagged_rate": 0.4076923076923077,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-040": {
+        "n": 130,
+        "mean_probability": 0.4556230993798146,
+        "flagged_rate": 0.4,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-041": {
+        "n": 130,
+        "mean_probability": 0.38929398718934793,
+        "flagged_rate": 0.2846153846153846,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-042": {
+        "n": 130,
+        "mean_probability": 0.4818934995967608,
+        "flagged_rate": 0.43846153846153846,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-043": {
+        "n": 130,
+        "mean_probability": 0.2332383958192972,
+        "flagged_rate": 0.08461538461538462,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-044": {
+        "n": 130,
+        "mean_probability": 0.31915110790958773,
+        "flagged_rate": 0.23846153846153847,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-045": {
+        "n": 130,
+        "mean_probability": 0.5181021920763529,
+        "flagged_rate": 0.5,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-046": {
+        "n": 130,
+        "mean_probability": 0.2726741974743513,
+        "flagged_rate": 0.13076923076923078,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-047": {
+        "n": 130,
+        "mean_probability": 0.298269399570731,
+        "flagged_rate": 0.19230769230769232,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-048": {
+        "n": 130,
+        "mean_probability": 0.17028784353572587,
+        "flagged_rate": 0.07692307692307693,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-049": {
+        "n": 130,
+        "mean_probability": 0.5813213139772415,
+        "flagged_rate": 0.6384615384615384,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "TF-050": {
+        "n": 130,
+        "mean_probability": 0.42307847360005746,
+        "flagged_rate": 0.33076923076923076,
+        "true_russian_prompt_rate": 0.23076923076923078
+      }
+    },
+    "topic_category": {
+      "Books": {
+        "n": 130,
+        "mean_probability": 0.2332383958192972,
+        "flagged_rate": 0.08461538461538462,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Community": {
+        "n": 260,
+        "mean_probability": 0.4448421792915234,
+        "flagged_rate": 0.39615384615384613,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Creativity": {
+        "n": 130,
+        "mean_probability": 0.5813213139772415,
+        "flagged_rate": 0.6384615384615384,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Culture": {
+        "n": 130,
+        "mean_probability": 0.5359898771230991,
+        "flagged_rate": 0.5692307692307692,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Daily life": {
+        "n": 260,
+        "mean_probability": 0.6546195411911377,
+        "flagged_rate": 0.75,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Education": {
+        "n": 260,
+        "mean_probability": 0.3603121504187584,
+        "flagged_rate": 0.2692307692307692,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Finance": {
+        "n": 130,
+        "mean_probability": 0.2005767998787073,
+        "flagged_rate": 0.09230769230769231,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Food": {
+        "n": 130,
+        "mean_probability": 0.38929398718934793,
+        "flagged_rate": 0.2846153846153846,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Gaming": {
+        "n": 130,
+        "mean_probability": 0.42563721047571074,
+        "flagged_rate": 0.3769230769230769,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Home": {
+        "n": 130,
+        "mean_probability": 0.22769075528933452,
+        "flagged_rate": 0.08461538461538462,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Music": {
+        "n": 130,
+        "mean_probability": 0.42307847360005746,
+        "flagged_rate": 0.33076923076923076,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Outdoors": {
+        "n": 130,
+        "mean_probability": 0.4556230993798146,
+        "flagged_rate": 0.4,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Productivity": {
+        "n": 260,
+        "mean_probability": 0.30871025374015937,
+        "flagged_rate": 0.2153846153846154,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Relationships": {
+        "n": 130,
+        "mean_probability": 0.4900606701580378,
+        "flagged_rate": 0.49230769230769234,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Science": {
+        "n": 130,
+        "mean_probability": 0.5652898674974075,
+        "flagged_rate": 0.5615384615384615,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Shopping": {
+        "n": 260,
+        "mean_probability": 0.3355552056231178,
+        "flagged_rate": 0.27692307692307694,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Sports": {
+        "n": 130,
+        "mean_probability": 0.6226833000779152,
+        "flagged_rate": 0.7923076923076923,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Technology": {
+        "n": 130,
+        "mean_probability": 0.2607571604160162,
+        "flagged_rate": 0.15384615384615385,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Traditions": {
+        "n": 130,
+        "mean_probability": 0.5952026612483539,
+        "flagged_rate": 0.6615384615384615,
+        "true_russian_prompt_rate": 0.23076923076923078
+      },
+      "Wellbeing": {
+        "n": 130,
+        "mean_probability": 0.4818934995967608,
+        "flagged_rate": 0.43846153846153846,
+        "true_russian_prompt_rate": 0.23076923076923078
+      }
+    }
+  }
+}

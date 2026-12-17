@@ -1,0 +1,16 @@
+{
+  "requests_by_utc_day": {
+    "2026-12-02:@cf/zai-org/glm-4.7-flash": 100,
+    "2026-12-03:@cf/zai-org/glm-4.7-flash": 94,
+    "2026-12-04:@cf/zai-org/glm-4.7-flash": 100,
+    "2026-12-05:@cf/zai-org/glm-4.7-flash": 39
+  },
+  "successful_requests": 329,
+  "failed_requests": 4,
+  "invalid_tweets": 3,
+  "duplicate_tweets": 6,
+  "near_duplicate_tweets": 20,
+  "quota_exhausted": false,
+  "accepted_tweets": 300,
+  "elapsed_seconds_this_run": 228.81200000000536
+}

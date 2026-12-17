@@ -1,0 +1,9 @@
+{
+  "api_requests": 5996,
+  "failed_requests": 1,
+  "invalid_outputs": 796,
+  "duplicate_outputs": 28,
+  "near_duplicate_outputs": 83,
+  "accepted_tweets": 28250,
+  "elapsed_seconds_this_run": 19110.657000000003
+}

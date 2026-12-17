@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "train": {
+      "Original": 10,
+      "NoHide": 10,
+      "Hide": 10,
+      "HideSmart": 10
+    },
+    "validation": {
+      "Original": 10,
+      "NoHide": 10,
+      "Hide": 10,
+      "HideSmart": 10
+    },
+    "test": {
+      "Original": 10,
+      "NoHide": 10,
+      "Hide": 10,
+      "HideSmart": 10
+    }
+  },
+  "topics_per_split": {
+    "train": 1,
+    "validation": 1,
+    "test": 1
+  },
+  "held_out_test_template_variants": [
+    "source-variant-44",
+    "source-variant-45",
+    "source-variant-46",
+    "source-variant-48"
+  ],
+  "cross_split_near_duplicates": 0,
+  "near_duplicate_pairs_within_split": 0,
+  "near_duplicate_tweets": 0,
+  "near_duplicate_tweet_rate": 0.0,
+  "near_duplicate_similarity_threshold": 0.88,
+  "seed": 42
+}

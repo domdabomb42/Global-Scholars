@@ -1,0 +1,8 @@
+{
+  "seconds": 4287.516000000003,
+  "best_validation_loss": 0.6657324433326721,
+  "best_checkpoint_step": 200,
+  "patience_counter": 3,
+  "epochs_sampled": 4,
+  "peak_gpu_gib": 3.4560317993164062
+}

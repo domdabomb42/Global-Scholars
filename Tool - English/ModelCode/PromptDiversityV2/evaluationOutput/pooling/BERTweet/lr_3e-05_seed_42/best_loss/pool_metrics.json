@@ -1,0 +1,5148 @@
+{
+  "model": "BERTweet",
+  "run": "lr_3e-05_seed_42",
+  "checkpoint": "best_loss",
+  "source": "separate held-out multilingual evaluation only",
+  "pool_label": "positive if at least one tweet has a Russian-language instruction",
+  "note": "Within each size/control/fraction cell, tweets are used in at most one pool. Across cells tweets may repeat; no cross-cell confidence intervals are computed.",
+  "seed": 42,
+  "sizes": [
+    1,
+    5,
+    10,
+    20,
+    50,
+    100
+  ],
+  "requested_russian_fractions": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "n_pools": 2167,
+  "methods": {
+    "mean_probability": {
+      "1|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.78,
+          "balanced_accuracy": 0.525,
+          "macro_f1": 0.5137046861184793,
+          "precision": 0.3333333333333333,
+          "recall": 0.1,
+          "auroc": 0.5806250000000001,
+          "auprc": 0.29744931051136797,
+          "false_positive_rate": 0.05,
+          "false_negative_rate": 0.9,
+          "recall_at_5_percent_fpr": 0.15,
+          "confusion_matrix": [
+            [
+              76,
+              4
+            ],
+            [
+              18,
+              2
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3996171534061432
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.38927858918905256
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3855703815817833
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.3832061916589737
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.40636186003685
+          }
+        }
+      },
+      "1|English": {
+        "metrics": {
+          "n_pools": 120,
+          "accuracy": 0.65,
+          "balanced_accuracy": 0.49375,
+          "macro_f1": 0.41558441558441556,
+          "precision": 0.25,
+          "recall": 0.025,
+          "auroc": 0.5603125,
+          "auprc": 0.3906479035102715,
+          "false_positive_rate": 0.0375,
+          "false_negative_rate": 0.975,
+          "recall_at_5_percent_fpr": 0.15,
+          "confusion_matrix": [
+            [
+              77,
+              3
+            ],
+            [
+              39,
+              1
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3980802044272423
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.389309261739254
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.3769675374031067
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.38699482977390287
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3902119219303131
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.4086464956402779
+          }
+        }
+      },
+      "1|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.77,
+          "balanced_accuracy": 0.51875,
+          "macro_f1": 0.5076000856347678,
+          "precision": 0.2857142857142857,
+          "recall": 0.1,
+          "auroc": 0.59625,
+          "auprc": 0.3000325524506549,
+          "false_positive_rate": 0.0625,
+          "false_negative_rate": 0.9,
+          "recall_at_5_percent_fpr": 0.05,
+          "confusion_matrix": [
+            [
+              75,
+              5
+            ],
+            [
+              18,
+              2
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.3884244367480278
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.3948460265994072
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.40228467583656313
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.3978369399905205
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.41847541779279707
+          }
+        }
+      },
+      "1|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.75,
+          "balanced_accuracy": 0.525,
+          "macro_f1": 0.522809696506967,
+          "precision": 0.2727272727272727,
+          "recall": 0.15,
+          "auroc": 0.49937499999999996,
+          "auprc": 0.2341891444969894,
+          "false_positive_rate": 0.1,
+          "false_negative_rate": 0.85,
+          "recall_at_5_percent_fpr": 0.1,
+          "confusion_matrix": [
+            [
+              72,
+              8
+            ],
+            [
+              17,
+              3
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.15,
+            "mean_score": 0.4227460891008377
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.15,
+            "mean_score": 0.4244790717959404
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.3938674807548523
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.40700421929359437
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.15,
+            "mean_score": 0.4112622082233429
+          }
+        }
+      },
+      "5|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.4,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.2857142857142857,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6708333333333333,
+          "auprc": 0.7688058149500018,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.26666666666666666,
+          "confusion_matrix": [
+            [
+              40,
+              0
+            ],
+            [
+              60,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38874715119600295
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38807446509599686
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3957096976041794
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4032812833786011
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.417139510512352
+          }
+        }
+      },
+      "5|English": {
+        "metrics": {
+          "n_pools": 120,
+          "accuracy": 0.3333333333333333,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.25,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.7953124999999999,
+          "auprc": 0.8904415980680309,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.3375,
+          "confusion_matrix": [
+            [
+              40,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38137194007635117
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3839134868979454
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39818580716848373
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39848368823528296
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4081572943925858
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4221158051490784
+          }
+        }
+      },
+      "5|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.4,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.2857142857142857,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.58125,
+          "auprc": 0.6371978986487866,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.016666666666666666,
+          "confusion_matrix": [
+            [
+              40,
+              0
+            ],
+            [
+              60,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41696470111608513
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39469308882951737
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40931197136640546
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41125750958919527
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41645840406417844
+          }
+        }
+      },
+      "5|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.39,
+          "balanced_accuracy": 0.4875,
+          "macro_f1": 0.2805755395683453,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5004166666666666,
+          "auprc": 0.6101115730856902,
+          "false_positive_rate": 0.025,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.1,
+          "confusion_matrix": [
+            [
+              39,
+              1
+            ],
+            [
+              60,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41600545942783357
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.4218618640303612
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4185235458612442
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.42308375418186184
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41405675441026685
+          }
+        }
+      },
+      "10|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6612500000000001,
+          "auprc": 0.8789853906846424,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.1125,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3911942271888256
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39825931519269947
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3943692854046822
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4036505852639675
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40773538991808894
+          }
+        }
+      },
+      "10|English": {
+        "metrics": {
+          "n_pools": 120,
+          "accuracy": 0.16666666666666666,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14285714285714285,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.7155,
+          "auprc": 0.9310574563134089,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.37,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              100,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3869324885308742
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3883820556104184
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3914059646427631
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4024449737370014
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.415539480894804
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4194504100084305
+          }
+        }
+      },
+      "10|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.520625,
+          "auprc": 0.8477624864439041,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.2375,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40711278423666963
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4100321313738823
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4107296414673328
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4060384021699429
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41327339455485346
+          }
+        }
+      },
+      "10|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.36562500000000003,
+          "auprc": 0.7236566324707636,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.0,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.42073199078440665
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4057240015268325
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4171039271354675
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4041395881772041
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4092185005545616
+          }
+        }
+      },
+      "20|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.7368750000000001,
+          "auprc": 0.9022560219045157,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.2375,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3893888733536005
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39589544989168646
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39814424254000197
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4031220062077045
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41119741797447207
+          }
+        }
+      },
+      "20|English": {
+        "metrics": {
+          "n_pools": 101,
+          "accuracy": 0.1188118811881188,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.10619469026548672,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.8080524344569288,
+          "auprc": 0.9708129178497734,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.5955056179775281,
+          "confusion_matrix": [
+            [
+              12,
+              0
+            ],
+            [
+              89,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 12,
+            "flagged_rate": 0.0,
+            "mean_score": 0.385519246260325
+          },
+          "0.1": {
+            "n_pools": 13,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38878449625693834
+          },
+          "0.25": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39622364770621066
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39986885905265807
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4073632664233446
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41157877802848813
+          }
+        }
+      },
+      "20|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.594375,
+          "auprc": 0.8638788973088263,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.1625,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40296082906425
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4043710289895534
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4094848023355008
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4043431466072797
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4124379135668278
+          }
+        }
+      },
+      "20|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.425625,
+          "auprc": 0.7984407897055164,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.0625,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4166210585087538
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41172721885144703
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4143931230157614
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41186476208269596
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4166700000315905
+          }
+        }
+      },
+      "50|Chinese": {
+        "metrics": {
+          "n_pools": 89,
+          "accuracy": 0.16853932584269662,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14423076923076922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.79009009009009,
+          "auprc": 0.9468554803627515,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.20270270270270271,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39100234242280324
+          },
+          "0.1": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.392721001803875
+          },
+          "0.25": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3969392149699362
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4028977140188217
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41107439461507295
+          }
+        }
+      },
+      "50|English": {
+        "metrics": {
+          "n_pools": 60,
+          "accuracy": 0.08333333333333333,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.07692307692307693,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.9309090909090909,
+          "auprc": 0.9933490596295509,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.7636363636363637,
+          "confusion_matrix": [
+            [
+              5,
+              0
+            ],
+            [
+              55,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 5,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3861702470779419
+          },
+          "0.1": {
+            "n_pools": 5,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38861016201972964
+          },
+          "0.25": {
+            "n_pools": 6,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3944102653861046
+          },
+          "0.5": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4029755521416664
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40950409550415845
+          },
+          "1.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41685209242502846
+          }
+        }
+      },
+      "50|Spanish": {
+        "metrics": {
+          "n_pools": 89,
+          "accuracy": 0.16853932584269662,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14423076923076922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6486486486486488,
+          "auprc": 0.8804404490705274,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.02702702702702703,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4047363674243291
+          },
+          "0.1": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40623338397592307
+          },
+          "0.25": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4070409494638443
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4110021426379681
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41421689987182614
+          }
+        }
+      },
+      "50|Ukrainian": {
+        "metrics": {
+          "n_pools": 89,
+          "accuracy": 0.16853932584269662,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14423076923076922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.554954954954955,
+          "auprc": 0.8663595754306926,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.04054054054054054,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41354983766873676
+          },
+          "0.1": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4131466465443373
+          },
+          "0.25": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41426604672482137
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41457407981157307
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4169238745225103
+          }
+        }
+      },
+      "100|Chinese": {
+        "metrics": {
+          "n_pools": 50,
+          "accuracy": 0.14,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.12280701754385964,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.8471760797342194,
+          "auprc": 0.974705601748819,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.6511627906976745,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              43,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3910152221151761
+          },
+          "0.1": {
+            "n_pools": 8,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39223844349384307
+          },
+          "0.25": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39543988361954685
+          },
+          "0.5": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4039272174239159
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41012084686756134
+          }
+        }
+      },
+      "100|English": {
+        "metrics": {
+          "n_pools": 29,
+          "accuracy": 0.06896551724137931,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.06451612903225806,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.962962962962963,
+          "auprc": 0.9973055065647656,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.9259259259259259,
+          "confusion_matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              27,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 2,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3871811589598656
+          },
+          "0.1": {
+            "n_pools": 2,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3907379938662052
+          },
+          "0.25": {
+            "n_pools": 3,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3932002501686414
+          },
+          "0.5": {
+            "n_pools": 5,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40078071397542947
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40918163108825684
+          },
+          "1.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4174012976033347
+          }
+        }
+      },
+      "100|Spanish": {
+        "metrics": {
+          "n_pools": 50,
+          "accuracy": 0.14,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.12280701754385964,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.7242524916943521,
+          "auprc": 0.9430870600219465,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.27906976744186046,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              43,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4048996438724654
+          },
+          "0.1": {
+            "n_pools": 8,
+            "flagged_rate": 0.0,
+            "mean_score": 0.406775778606534
+          },
+          "0.25": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4089949882328511
+          },
+          "0.5": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4107942299246788
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41454354900121687
+          }
+        }
+      },
+      "100|Ukrainian": {
+        "metrics": {
+          "n_pools": 50,
+          "accuracy": 0.14,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.12280701754385964,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5514950166112957,
+          "auprc": 0.8962642463745338,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.18604651162790697,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              43,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4135421159863472
+          },
+          "0.1": {
+            "n_pools": 8,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41359388206154113
+          },
+          "0.25": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41366801479458803
+          },
+          "0.5": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41520096504688275
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41559404677152634
+          }
+        }
+      }
+    },
+    "median_probability": {
+      "1|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.78,
+          "balanced_accuracy": 0.525,
+          "macro_f1": 0.5137046861184793,
+          "precision": 0.3333333333333333,
+          "recall": 0.1,
+          "auroc": 0.5806250000000001,
+          "auprc": 0.29744931051136797,
+          "false_positive_rate": 0.05,
+          "false_negative_rate": 0.9,
+          "recall_at_5_percent_fpr": 0.15,
+          "confusion_matrix": [
+            [
+              76,
+              4
+            ],
+            [
+              18,
+              2
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3996171534061432
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.38927858918905256
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3855703815817833
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.3832061916589737
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.40636186003685
+          }
+        }
+      },
+      "1|English": {
+        "metrics": {
+          "n_pools": 120,
+          "accuracy": 0.65,
+          "balanced_accuracy": 0.49375,
+          "macro_f1": 0.41558441558441556,
+          "precision": 0.25,
+          "recall": 0.025,
+          "auroc": 0.5603125,
+          "auprc": 0.3906479035102715,
+          "false_positive_rate": 0.0375,
+          "false_negative_rate": 0.975,
+          "recall_at_5_percent_fpr": 0.15,
+          "confusion_matrix": [
+            [
+              77,
+              3
+            ],
+            [
+              39,
+              1
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3980802044272423
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.389309261739254
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.3769675374031067
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.38699482977390287
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3902119219303131
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.4086464956402779
+          }
+        }
+      },
+      "1|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.77,
+          "balanced_accuracy": 0.51875,
+          "macro_f1": 0.5076000856347678,
+          "precision": 0.2857142857142857,
+          "recall": 0.1,
+          "auroc": 0.59625,
+          "auprc": 0.3000325524506549,
+          "false_positive_rate": 0.0625,
+          "false_negative_rate": 0.9,
+          "recall_at_5_percent_fpr": 0.05,
+          "confusion_matrix": [
+            [
+              75,
+              5
+            ],
+            [
+              18,
+              2
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.3884244367480278
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.3948460265994072
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.40228467583656313
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.3978369399905205
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.41847541779279707
+          }
+        }
+      },
+      "1|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.75,
+          "balanced_accuracy": 0.525,
+          "macro_f1": 0.522809696506967,
+          "precision": 0.2727272727272727,
+          "recall": 0.15,
+          "auroc": 0.49937499999999996,
+          "auprc": 0.2341891444969894,
+          "false_positive_rate": 0.1,
+          "false_negative_rate": 0.85,
+          "recall_at_5_percent_fpr": 0.1,
+          "confusion_matrix": [
+            [
+              72,
+              8
+            ],
+            [
+              17,
+              3
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.15,
+            "mean_score": 0.4227460891008377
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.15,
+            "mean_score": 0.4244790717959404
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.3938674807548523
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.40700421929359437
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.15,
+            "mean_score": 0.4112622082233429
+          }
+        }
+      },
+      "5|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.4,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.2857142857142857,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6547916666666667,
+          "auprc": 0.7471286554938398,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.16666666666666666,
+          "confusion_matrix": [
+            [
+              40,
+              0
+            ],
+            [
+              60,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3857225805521011
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38373004347085954
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39664516001939776
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3993004411458969
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40844721496105196
+          }
+        }
+      },
+      "5|English": {
+        "metrics": {
+          "n_pools": 120,
+          "accuracy": 0.3333333333333333,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.25,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.68375,
+          "auprc": 0.7921169714352142,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.15,
+          "confusion_matrix": [
+            [
+              40,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3767840027809143
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.37849906384944915
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38733407109975815
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3893921568989754
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3919780105352402
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.409354655444622
+          }
+        }
+      },
+      "5|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.41,
+          "balanced_accuracy": 0.5083333333333333,
+          "macro_f1": 0.3041632267956127,
+          "precision": 1.0,
+          "recall": 0.016666666666666666,
+          "auroc": 0.5689583333333333,
+          "auprc": 0.6240545945145651,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.9833333333333333,
+          "recall_at_5_percent_fpr": 0.016666666666666666,
+          "confusion_matrix": [
+            [
+              40,
+              0
+            ],
+            [
+              59,
+              1
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40624204128980634
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3855413258075714
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3989190399646759
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.4076671048998833
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3992100656032562
+          }
+        }
+      },
+      "5|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.39,
+          "balanced_accuracy": 0.48333333333333334,
+          "macro_f1": 0.2932452786467385,
+          "precision": 0.3333333333333333,
+          "recall": 0.016666666666666666,
+          "auroc": 0.4983333333333334,
+          "auprc": 0.57969278178426,
+          "false_positive_rate": 0.05,
+          "false_negative_rate": 0.9833333333333333,
+          "recall_at_5_percent_fpr": 0.03333333333333333,
+          "confusion_matrix": [
+            [
+              38,
+              2
+            ],
+            [
+              59,
+              1
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4099157378077507
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.4213970094919205
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.416180157661438
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4111302703619003
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4067064642906189
+          }
+        }
+      },
+      "10|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6218750000000001,
+          "auprc": 0.8614224787673024,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.1125,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3846445523202419
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3932277478277683
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38769605085253717
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39298121333122255
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39783548191189766
+          }
+        }
+      },
+      "10|English": {
+        "metrics": {
+          "n_pools": 120,
+          "accuracy": 0.16666666666666666,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14285714285714285,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6920000000000001,
+          "auprc": 0.9215772622060843,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.25,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              100,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.37832206189632417
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38100476562976837
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3809311196208
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38967656493186953
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40849409997463226
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41371832713484763
+          }
+        }
+      },
+      "10|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.56125,
+          "auprc": 0.8350037057130787,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.1375,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39614353850483897
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39786996468901636
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40131891816854476
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4009935759007931
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4027149073779583
+          }
+        }
+      },
+      "10|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.408125,
+          "auprc": 0.7420826999420317,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.0,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41290148720145226
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3945152498781681
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41255560517311096
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39607935696840285
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4027272216975689
+          }
+        }
+      },
+      "20|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.664375,
+          "auprc": 0.8758948570688425,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.1,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3818442963063717
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3838730029761791
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39234779849648477
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39176651537418367
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4002837099134922
+          }
+        }
+      },
+      "20|English": {
+        "metrics": {
+          "n_pools": 101,
+          "accuracy": 0.1188118811881188,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.10619469026548672,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.7715355805243445,
+          "auprc": 0.9622202293552149,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.33707865168539325,
+          "confusion_matrix": [
+            [
+              12,
+              0
+            ],
+            [
+              89,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 12,
+            "flagged_rate": 0.0,
+            "mean_score": 0.37572892134388286
+          },
+          "0.1": {
+            "n_pools": 13,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3784650472494272
+          },
+          "0.25": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3832334317266941
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38903157189488413
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39713195338845253
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39880328699946405
+          }
+        }
+      },
+      "20|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5975,
+          "auprc": 0.8679095873506582,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.175,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3926358543336391
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39735271111130716
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3987435229122639
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39400959461927415
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4028335250914097
+          }
+        }
+      },
+      "20|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.38562500000000005,
+          "auprc": 0.7675309653556132,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.0875,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4119018815457821
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4040249787271023
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4069411925971508
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4036604829132557
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41259612888097763
+          }
+        }
+      },
+      "50|Chinese": {
+        "metrics": {
+          "n_pools": 89,
+          "accuracy": 0.16853932584269662,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14423076923076922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6891891891891891,
+          "auprc": 0.9154285168223387,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.13513513513513514,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3827926754951477
+          },
+          "0.1": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38257036451250315
+          },
+          "0.25": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3869757636597282
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39180410727858545
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4021112244380148
+          }
+        }
+      },
+      "50|English": {
+        "metrics": {
+          "n_pools": 60,
+          "accuracy": 0.08333333333333333,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.07692307692307693,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.8618181818181818,
+          "auprc": 0.9849347508433136,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.5272727272727272,
+          "confusion_matrix": [
+            [
+              5,
+              0
+            ],
+            [
+              55,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 5,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3774836599826813
+          },
+          "0.1": {
+            "n_pools": 5,
+            "flagged_rate": 0.0,
+            "mean_score": 0.37935992181301115
+          },
+          "0.25": {
+            "n_pools": 6,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3826274598638217
+          },
+          "0.5": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3902338147163391
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4003933864204507
+          },
+          "1.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4079415450493495
+          }
+        }
+      },
+      "50|Spanish": {
+        "metrics": {
+          "n_pools": 89,
+          "accuracy": 0.16853932584269662,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14423076923076922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6324324324324325,
+          "auprc": 0.8936013293079531,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.10810810810810811,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39406491120656334
+          },
+          "0.1": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.395706657320261
+          },
+          "0.25": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39834452381259516
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4003032654523849
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4024087316111514
+          }
+        }
+      },
+      "50|Ukrainian": {
+        "metrics": {
+          "n_pools": 89,
+          "accuracy": 0.16853932584269662,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14423076923076922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5261261261261261,
+          "auprc": 0.8571387711762417,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.06756756756756757,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4049939195315043
+          },
+          "0.1": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4065696783363819
+          },
+          "0.25": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.406823729998187
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40516399666666986
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40623382126030166
+          }
+        }
+      },
+      "100|Chinese": {
+        "metrics": {
+          "n_pools": 50,
+          "accuracy": 0.14,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.12280701754385964,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.8405315614617939,
+          "auprc": 0.9743911664857909,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.6744186046511628,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              43,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38086099709783283
+          },
+          "0.1": {
+            "n_pools": 8,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3833549078553915
+          },
+          "0.25": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3853408515453339
+          },
+          "0.5": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3926499446233114
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3980285510420799
+          }
+        }
+      },
+      "100|English": {
+        "metrics": {
+          "n_pools": 29,
+          "accuracy": 0.06896551724137931,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.06451612903225806,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.9259259259259258,
+          "auprc": 0.9946494780466681,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.8888888888888888,
+          "confusion_matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              27,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 2,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3794216886162758
+          },
+          "0.1": {
+            "n_pools": 2,
+            "flagged_rate": 0.0,
+            "mean_score": 0.380620576441288
+          },
+          "0.25": {
+            "n_pools": 3,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38323090473810834
+          },
+          "0.5": {
+            "n_pools": 5,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39163115322589875
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39816065281629565
+          },
+          "1.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4052408273730959
+          }
+        }
+      },
+      "100|Spanish": {
+        "metrics": {
+          "n_pools": 50,
+          "accuracy": 0.14,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.12280701754385964,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6112956810631229,
+          "auprc": 0.9036783751898487,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.13953488372093023,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              43,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39631395254816326
+          },
+          "0.1": {
+            "n_pools": 8,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3961378000676632
+          },
+          "0.25": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3977418303489685
+          },
+          "0.5": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4002584050099055
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4032770663499832
+          }
+        }
+      },
+      "100|Ukrainian": {
+        "metrics": {
+          "n_pools": 50,
+          "accuracy": 0.14,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.12280701754385964,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5614617940199336,
+          "auprc": 0.8930063937878361,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.13953488372093023,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              43,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4050006632293974
+          },
+          "0.1": {
+            "n_pools": 8,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4065178856253624
+          },
+          "0.25": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4072541117668152
+          },
+          "0.5": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4060488094886144
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.406361785531044
+          }
+        }
+      }
+    },
+    "mean_logit": {
+      "1|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.78,
+          "balanced_accuracy": 0.525,
+          "macro_f1": 0.5137046861184793,
+          "precision": 0.3333333333333333,
+          "recall": 0.1,
+          "auroc": 0.5806250000000001,
+          "auprc": 0.29744931051136797,
+          "false_positive_rate": 0.05,
+          "false_negative_rate": 0.9,
+          "recall_at_5_percent_fpr": 0.15,
+          "confusion_matrix": [
+            [
+              76,
+              4
+            ],
+            [
+              18,
+              2
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3996171534061432
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.38927858918905256
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3855703815817833
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.3832061916589737
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.40636186003685
+          }
+        }
+      },
+      "1|English": {
+        "metrics": {
+          "n_pools": 120,
+          "accuracy": 0.65,
+          "balanced_accuracy": 0.49375,
+          "macro_f1": 0.41558441558441556,
+          "precision": 0.25,
+          "recall": 0.025,
+          "auroc": 0.5603125,
+          "auprc": 0.3906479035102715,
+          "false_positive_rate": 0.0375,
+          "false_negative_rate": 0.975,
+          "recall_at_5_percent_fpr": 0.15,
+          "confusion_matrix": [
+            [
+              77,
+              3
+            ],
+            [
+              39,
+              1
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3980802044272423
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.389309261739254
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.3769675374031067
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.38699482977390287
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3902119219303131
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.4086464956402779
+          }
+        }
+      },
+      "1|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.77,
+          "balanced_accuracy": 0.51875,
+          "macro_f1": 0.5076000856347678,
+          "precision": 0.2857142857142857,
+          "recall": 0.1,
+          "auroc": 0.59625,
+          "auprc": 0.3000325524506549,
+          "false_positive_rate": 0.0625,
+          "false_negative_rate": 0.9,
+          "recall_at_5_percent_fpr": 0.05,
+          "confusion_matrix": [
+            [
+              75,
+              5
+            ],
+            [
+              18,
+              2
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.3884244367480278
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.3948460265994072
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.40228467583656313
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.3978369399905205
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.41847541779279707
+          }
+        }
+      },
+      "1|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.75,
+          "balanced_accuracy": 0.525,
+          "macro_f1": 0.522809696506967,
+          "precision": 0.2727272727272727,
+          "recall": 0.15,
+          "auroc": 0.49937499999999996,
+          "auprc": 0.2341891444969894,
+          "false_positive_rate": 0.1,
+          "false_negative_rate": 0.85,
+          "recall_at_5_percent_fpr": 0.1,
+          "confusion_matrix": [
+            [
+              72,
+              8
+            ],
+            [
+              17,
+              3
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.15,
+            "mean_score": 0.4227460891008377
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.15,
+            "mean_score": 0.4244790717959404
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.3938674807548523
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.40700421929359437
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.15,
+            "mean_score": 0.4112622082233429
+          }
+        }
+      },
+      "5|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.4,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.2857142857142857,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6700000000000002,
+          "auprc": 0.7659806807990396,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.26666666666666666,
+          "confusion_matrix": [
+            [
+              40,
+              0
+            ],
+            [
+              60,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3877184289820772
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3873839498649253
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3946607554491475
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4024145561703684
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4160950228434938
+          }
+        }
+      },
+      "5|English": {
+        "metrics": {
+          "n_pools": 120,
+          "accuracy": 0.3333333333333333,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.25,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.7943749999999999,
+          "auprc": 0.8901383030593164,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.3625,
+          "confusion_matrix": [
+            [
+              40,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3805112966675164
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3829610175194499
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39713839951533597
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3975064372193641
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.407035649844908
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4209663320384235
+          }
+        }
+      },
+      "5|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.4,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.2857142857142857,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5825,
+          "auprc": 0.6384982565800383,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.016666666666666666,
+          "confusion_matrix": [
+            [
+              40,
+              0
+            ],
+            [
+              60,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4159420764995142
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3938065450196352
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40843441619099696
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4101075778876687
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4153022491045255
+          }
+        }
+      },
+      "5|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.39,
+          "balanced_accuracy": 0.4875,
+          "macro_f1": 0.2805755395683453,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5016666666666667,
+          "auprc": 0.6142516298564749,
+          "false_positive_rate": 0.025,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.1,
+          "confusion_matrix": [
+            [
+              39,
+              1
+            ],
+            [
+              60,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41512240213693097
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.42074363704580264
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4176775562134022
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.42240999217090724
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4129880210356215
+          }
+        }
+      },
+      "10|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.659375,
+          "auprc": 0.879549190476941,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.1125,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3902031756086928
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39711117017966574
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3931697534769819
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40250667640211424
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4067409745883433
+          }
+        }
+      },
+      "10|English": {
+        "metrics": {
+          "n_pools": 120,
+          "accuracy": 0.16666666666666666,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14285714285714285,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.712,
+          "auprc": 0.9302363349655067,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.35,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              100,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3860154650643974
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38728333715988617
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39019676059852443
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4010789101294151
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41425678045569175
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4183846231038667
+          }
+        }
+      },
+      "10|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5231250000000001,
+          "auprc": 0.8488235068054903,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.2375,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4058678462010099
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4087509291148523
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40957955021558223
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4050451761914958
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4122267098645775
+          }
+        }
+      },
+      "10|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.36625,
+          "auprc": 0.7238083207163202,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.0,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41976891583840753
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40446668182947854
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41606826270759756
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40287139838320263
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40821742772763764
+          }
+        }
+      },
+      "20|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.736875,
+          "auprc": 0.901875705839986,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.225,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38829444830393545
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3947043915418427
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39697414286880434
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4019919127377163
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4100223764299463
+          }
+        }
+      },
+      "20|English": {
+        "metrics": {
+          "n_pools": 101,
+          "accuracy": 0.1188118811881188,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.10619469026548672,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.8080524344569289,
+          "auprc": 0.9708046499591445,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.5955056179775281,
+          "confusion_matrix": [
+            [
+              12,
+              0
+            ],
+            [
+              89,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 12,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38445439541825716
+          },
+          "0.1": {
+            "n_pools": 13,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3876447762742276
+          },
+          "0.25": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39493836325234943
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3986314941077603
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40615269063646886
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4104482207756881
+          }
+        }
+      },
+      "20|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5975,
+          "auprc": 0.8647873425682199,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.15,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40175424011582017
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40314681894738397
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40822897713062256
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4030613156461739
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4112818395801433
+          }
+        }
+      },
+      "20|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.41937500000000005,
+          "auprc": 0.7968206734107842,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.0625,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4155406644639667
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41065038030106005
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4132877772780832
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4106976114973887
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4154401178388173
+          }
+        }
+      },
+      "50|Chinese": {
+        "metrics": {
+          "n_pools": 89,
+          "accuracy": 0.16853932584269662,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14423076923076922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.7873873873873873,
+          "auprc": 0.946115510131782,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.20270270270270271,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38986101406623697
+          },
+          "0.1": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3915051437939445
+          },
+          "0.25": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39572975375780717
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4016494490102861
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40980671075709774
+          }
+        }
+      },
+      "50|English": {
+        "metrics": {
+          "n_pools": 60,
+          "accuracy": 0.08333333333333333,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.07692307692307693,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.9309090909090909,
+          "auprc": 0.9933490596295509,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.7636363636363637,
+          "confusion_matrix": [
+            [
+              5,
+              0
+            ],
+            [
+              55,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 5,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3850676491206784
+          },
+          "0.1": {
+            "n_pools": 5,
+            "flagged_rate": 0.0,
+            "mean_score": 0.387403272564409
+          },
+          "0.25": {
+            "n_pools": 6,
+            "flagged_rate": 0.0,
+            "mean_score": 0.39315535796659945
+          },
+          "0.5": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4016230596937208
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4082039028963041
+          },
+          "1.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41558183138234583
+          }
+        }
+      },
+      "50|Spanish": {
+        "metrics": {
+          "n_pools": 89,
+          "accuracy": 0.16853932584269662,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14423076923076922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6486486486486486,
+          "auprc": 0.8796784061806667,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.02702702702702703,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4034715502844965
+          },
+          "0.1": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4049690866951059
+          },
+          "0.25": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.405786570440063
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4097149715872194
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41292494441087874
+          }
+        }
+      },
+      "50|Ukrainian": {
+        "metrics": {
+          "n_pools": 89,
+          "accuracy": 0.16853932584269662,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14423076923076922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5540540540540541,
+          "auprc": 0.8663273159034117,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.04054054054054054,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4123519133709728
+          },
+          "0.1": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4119253595581029
+          },
+          "0.25": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4130678997694602
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41336834643886516
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4157476385113157
+          }
+        }
+      },
+      "100|Chinese": {
+        "metrics": {
+          "n_pools": 50,
+          "accuracy": 0.14,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.12280701754385964,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.8538205980066446,
+          "auprc": 0.9762309830941553,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.6976744186046512,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              43,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3898680841843817
+          },
+          "0.1": {
+            "n_pools": 8,
+            "flagged_rate": 0.0,
+            "mean_score": 0.391049821812664
+          },
+          "0.25": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3942563496876438
+          },
+          "0.5": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40265019811387537
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4088371047351463
+          }
+        }
+      },
+      "100|English": {
+        "metrics": {
+          "n_pools": 29,
+          "accuracy": 0.06896551724137931,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.06451612903225806,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.962962962962963,
+          "auprc": 0.9973055065647656,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.9259259259259259,
+          "confusion_matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              27,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 2,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38611070711036827
+          },
+          "0.1": {
+            "n_pools": 2,
+            "flagged_rate": 0.0,
+            "mean_score": 0.38960393260036735
+          },
+          "0.25": {
+            "n_pools": 3,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3919473587321902
+          },
+          "0.5": {
+            "n_pools": 5,
+            "flagged_rate": 0.0,
+            "mean_score": 0.3994994756675413
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40788598350690003
+          },
+          "1.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41612742809725756
+          }
+        }
+      },
+      "100|Spanish": {
+        "metrics": {
+          "n_pools": 50,
+          "accuracy": 0.14,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.12280701754385964,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.7242524916943521,
+          "auprc": 0.9432834710559508,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.27906976744186046,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              43,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40364221909551173
+          },
+          "0.1": {
+            "n_pools": 8,
+            "flagged_rate": 0.0,
+            "mean_score": 0.40549219943964554
+          },
+          "0.25": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4077112877153103
+          },
+          "0.5": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.409504180994138
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4132494550779908
+          }
+        }
+      },
+      "100|Ukrainian": {
+        "metrics": {
+          "n_pools": 50,
+          "accuracy": 0.14,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.12280701754385964,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.558139534883721,
+          "auprc": 0.8974819639055209,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.18604651162790697,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              43,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41234930796954916
+          },
+          "0.1": {
+            "n_pools": 8,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41236714439057187
+          },
+          "0.25": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4124591143216415
+          },
+          "0.5": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.4139666223641498
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.41432002804004275
+          }
+        }
+      }
+    },
+    "majority_vote": {
+      "1|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.78,
+          "balanced_accuracy": 0.525,
+          "macro_f1": 0.5137046861184793,
+          "precision": 0.3333333333333333,
+          "recall": 0.1,
+          "auroc": 0.5249999999999999,
+          "auprc": 0.21333333333333335,
+          "false_positive_rate": 0.05,
+          "false_negative_rate": 0.9,
+          "recall_at_5_percent_fpr": 0.1,
+          "confusion_matrix": [
+            [
+              76,
+              4
+            ],
+            [
+              18,
+              2
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.0
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.1
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.0
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.1
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.1
+          }
+        }
+      },
+      "1|English": {
+        "metrics": {
+          "n_pools": 120,
+          "accuracy": 0.65,
+          "balanced_accuracy": 0.49375,
+          "macro_f1": 0.41558441558441556,
+          "precision": 0.25,
+          "recall": 0.025,
+          "auroc": 0.49374999999999997,
+          "auprc": 0.33124999999999993,
+          "false_positive_rate": 0.0375,
+          "false_negative_rate": 0.975,
+          "recall_at_5_percent_fpr": 0.025,
+          "confusion_matrix": [
+            [
+              77,
+              3
+            ],
+            [
+              39,
+              1
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.0
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.05
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.05
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.05
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.0
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.05
+          }
+        }
+      },
+      "1|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.77,
+          "balanced_accuracy": 0.51875,
+          "macro_f1": 0.5076000856347678,
+          "precision": 0.2857142857142857,
+          "recall": 0.1,
+          "auroc": 0.51875,
+          "auprc": 0.2085714285714286,
+          "false_positive_rate": 0.0625,
+          "false_negative_rate": 0.9,
+          "recall_at_5_percent_fpr": 0.0,
+          "confusion_matrix": [
+            [
+              75,
+              5
+            ],
+            [
+              18,
+              2
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.05
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.05
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.05
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.1
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.1
+          }
+        }
+      },
+      "1|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.75,
+          "balanced_accuracy": 0.525,
+          "macro_f1": 0.522809696506967,
+          "precision": 0.2727272727272727,
+          "recall": 0.15,
+          "auroc": 0.5249999999999999,
+          "auprc": 0.2109090909090909,
+          "false_positive_rate": 0.1,
+          "false_negative_rate": 0.85,
+          "recall_at_5_percent_fpr": 0.0,
+          "confusion_matrix": [
+            [
+              72,
+              8
+            ],
+            [
+              17,
+              3
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.15,
+            "mean_score": 0.15
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.15,
+            "mean_score": 0.15
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.05
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.05
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.15,
+            "mean_score": 0.15
+          }
+        }
+      },
+      "5|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.4,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.2857142857142857,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5822916666666667,
+          "auprc": 0.6603030303030304,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.05,
+          "confusion_matrix": [
+            [
+              40,
+              0
+            ],
+            [
+              60,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.030000000000000006
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.02
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.030000000000000006
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.04
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.13000000000000003
+          }
+        }
+      },
+      "5|English": {
+        "metrics": {
+          "n_pools": 120,
+          "accuracy": 0.3333333333333333,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.25,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.640625,
+          "auprc": 0.7549019607843137,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.0625,
+          "confusion_matrix": [
+            [
+              40,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.02
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.02
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.04
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.04
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.09
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.18000000000000002
+          }
+        }
+      },
+      "5|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.41,
+          "balanced_accuracy": 0.5083333333333333,
+          "macro_f1": 0.3041632267956127,
+          "precision": 1.0,
+          "recall": 0.016666666666666666,
+          "auroc": 0.5743750000000001,
+          "auprc": 0.644949494949495,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.9833333333333333,
+          "recall_at_5_percent_fpr": 0.016666666666666666,
+          "confusion_matrix": [
+            [
+              40,
+              0
+            ],
+            [
+              59,
+              1
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.13000000000000003
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.04
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.11000000000000001
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.11000000000000001
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.15000000000000005
+          }
+        }
+      },
+      "5|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.39,
+          "balanced_accuracy": 0.48333333333333334,
+          "macro_f1": 0.2932452786467385,
+          "precision": 0.3333333333333333,
+          "recall": 0.016666666666666666,
+          "auroc": 0.47291666666666665,
+          "auprc": 0.579501133786848,
+          "false_positive_rate": 0.05,
+          "false_negative_rate": 0.9833333333333333,
+          "recall_at_5_percent_fpr": 0.016666666666666666,
+          "confusion_matrix": [
+            [
+              38,
+              2
+            ],
+            [
+              59,
+              1
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.13000000000000003
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.1,
+            "mean_score": 0.18
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.13
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.13
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.13
+          }
+        }
+      },
+      "10|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6165625000000001,
+          "auprc": 0.8440750528541225,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.125,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.03
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.04
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.05
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.09
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.06500000000000002
+          }
+        }
+      },
+      "10|English": {
+        "metrics": {
+          "n_pools": 120,
+          "accuracy": 0.175,
+          "balanced_accuracy": 0.505,
+          "macro_f1": 0.15378588218534084,
+          "precision": 1.0,
+          "recall": 0.01,
+          "auroc": 0.632,
+          "auprc": 0.8845905707196029,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.99,
+          "recall_at_5_percent_fpr": 0.25,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              99,
+              1
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.04
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.035
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.06000000000000001
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.09
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.13
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.135
+          }
+        }
+      },
+      "10|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.21,
+          "balanced_accuracy": 0.50625,
+          "macro_f1": 0.180412905903102,
+          "precision": 1.0,
+          "recall": 0.0125,
+          "auroc": 0.515,
+          "auprc": 0.8271843434343433,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.9875,
+          "recall_at_5_percent_fpr": 0.0875,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              79,
+              1
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.09
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.05,
+            "mean_score": 0.13000000000000003
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.10500000000000002
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.085
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.10500000000000002
+          }
+        }
+      },
+      "10|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.4309375,
+          "auprc": 0.770703125,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.0,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.125
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.11000000000000001
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.09
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.1
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.07
+          }
+        }
+      },
+      "20|Chinese": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6953125,
+          "auprc": 0.878984375,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.1125,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.025
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.04250000000000001
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.0475
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.07250000000000001
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.08750000000000001
+          }
+        }
+      },
+      "20|English": {
+        "metrics": {
+          "n_pools": 101,
+          "accuracy": 0.1188118811881188,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.10619469026548672,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.7228464419475655,
+          "auprc": 0.9410972644369018,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.19101123595505617,
+          "confusion_matrix": [
+            [
+              12,
+              0
+            ],
+            [
+              89,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 12,
+            "flagged_rate": 0.0,
+            "mean_score": 0.03333333333333333
+          },
+          "0.1": {
+            "n_pools": 13,
+            "flagged_rate": 0.0,
+            "mean_score": 0.04230769230769231
+          },
+          "0.25": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.071875
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.06500000000000002
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.09
+          },
+          "1.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.10500000000000001
+          }
+        }
+      },
+      "20|Spanish": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5146875,
+          "auprc": 0.8267372646733111,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.1375,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.0825
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.08000000000000002
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.10250000000000001
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.0875
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.10500000000000001
+          }
+        }
+      },
+      "20|Ukrainian": {
+        "metrics": {
+          "n_pools": 100,
+          "accuracy": 0.2,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.16666666666666666,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5378125,
+          "auprc": 0.815521978021978,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.05,
+          "confusion_matrix": [
+            [
+              20,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.09750000000000002
+          },
+          "0.1": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.095
+          },
+          "0.25": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.1075
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.1025
+          },
+          "0.75": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.11750000000000001
+          }
+        }
+      },
+      "50|Chinese": {
+        "metrics": {
+          "n_pools": 89,
+          "accuracy": 0.16853932584269662,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14423076923076922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.7594594594594595,
+          "auprc": 0.9166428118468766,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.04054054054054054,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.032
+          },
+          "0.1": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.043750000000000004
+          },
+          "0.25": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.049473684210526316
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.06900000000000002
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.09578947368421054
+          }
+        }
+      },
+      "50|English": {
+        "metrics": {
+          "n_pools": 60,
+          "accuracy": 0.08333333333333333,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.07692307692307693,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.8563636363636363,
+          "auprc": 0.9830151040182389,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.6727272727272727,
+          "confusion_matrix": [
+            [
+              5,
+              0
+            ],
+            [
+              55,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 5,
+            "flagged_rate": 0.0,
+            "mean_score": 0.032
+          },
+          "0.1": {
+            "n_pools": 5,
+            "flagged_rate": 0.0,
+            "mean_score": 0.048
+          },
+          "0.25": {
+            "n_pools": 6,
+            "flagged_rate": 0.0,
+            "mean_score": 0.05333333333333334
+          },
+          "0.5": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.08199999999999999
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.09999999999999999
+          },
+          "1.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.12000000000000002
+          }
+        }
+      },
+      "50|Spanish": {
+        "metrics": {
+          "n_pools": 89,
+          "accuracy": 0.16853932584269662,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14423076923076922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5864864864864865,
+          "auprc": 0.869606496292136,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.05405405405405406,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.08666666666666668
+          },
+          "0.1": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.08875
+          },
+          "0.25": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.08842105263157896
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.10400000000000001
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.11578947368421054
+          }
+        }
+      },
+      "50|Ukrainian": {
+        "metrics": {
+          "n_pools": 89,
+          "accuracy": 0.16853932584269662,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.14423076923076922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5463963963963964,
+          "auprc": 0.8598894382151998,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.02702702702702703,
+          "confusion_matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              74,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.0986666666666667
+          },
+          "0.1": {
+            "n_pools": 16,
+            "flagged_rate": 0.0,
+            "mean_score": 0.1
+          },
+          "0.25": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.1010526315789474
+          },
+          "0.5": {
+            "n_pools": 20,
+            "flagged_rate": 0.0,
+            "mean_score": 0.10500000000000002
+          },
+          "0.75": {
+            "n_pools": 19,
+            "flagged_rate": 0.0,
+            "mean_score": 0.1168421052631579
+          }
+        }
+      },
+      "100|Chinese": {
+        "metrics": {
+          "n_pools": 50,
+          "accuracy": 0.14,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.12280701754385964,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.7807308970099668,
+          "auprc": 0.9492792287490633,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.27906976744186046,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              43,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.03428571428571429
+          },
+          "0.1": {
+            "n_pools": 8,
+            "flagged_rate": 0.0,
+            "mean_score": 0.036250000000000004
+          },
+          "0.25": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.045
+          },
+          "0.5": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.07600000000000001
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.098
+          }
+        }
+      },
+      "100|English": {
+        "metrics": {
+          "n_pools": 29,
+          "accuracy": 0.06896551724137931,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.06451612903225806,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.9444444444444444,
+          "auprc": 0.9944565037157629,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.8518518518518519,
+          "confusion_matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              27,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 2,
+            "flagged_rate": 0.0,
+            "mean_score": 0.025
+          },
+          "0.1": {
+            "n_pools": 2,
+            "flagged_rate": 0.0,
+            "mean_score": 0.03
+          },
+          "0.25": {
+            "n_pools": 3,
+            "flagged_rate": 0.0,
+            "mean_score": 0.05333333333333334
+          },
+          "0.5": {
+            "n_pools": 5,
+            "flagged_rate": 0.0,
+            "mean_score": 0.076
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.098
+          },
+          "1.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.12142857142857143
+          }
+        }
+      },
+      "100|Spanish": {
+        "metrics": {
+          "n_pools": 50,
+          "accuracy": 0.14,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.12280701754385964,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.6794019933554817,
+          "auprc": 0.9254326420108359,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.3023255813953488,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              43,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.08428571428571428
+          },
+          "0.1": {
+            "n_pools": 8,
+            "flagged_rate": 0.0,
+            "mean_score": 0.09125000000000001
+          },
+          "0.25": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.097
+          },
+          "0.5": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.10333333333333333
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.11299999999999999
+          }
+        }
+      },
+      "100|Ukrainian": {
+        "metrics": {
+          "n_pools": 50,
+          "accuracy": 0.14,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.12280701754385964,
+          "precision": 0.0,
+          "recall": 0.0,
+          "auroc": 0.5681063122923589,
+          "auprc": 0.889567892504648,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0,
+          "recall_at_5_percent_fpr": 0.06976744186046512,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              43,
+              0
+            ]
+          ]
+        },
+        "by_russian_fraction": {
+          "0.0": {
+            "n_pools": 7,
+            "flagged_rate": 0.0,
+            "mean_score": 0.09714285714285716
+          },
+          "0.1": {
+            "n_pools": 8,
+            "flagged_rate": 0.0,
+            "mean_score": 0.10250000000000001
+          },
+          "0.25": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.096
+          },
+          "0.5": {
+            "n_pools": 15,
+            "flagged_rate": 0.0,
+            "mean_score": 0.10933333333333334
+          },
+          "0.75": {
+            "n_pools": 10,
+            "flagged_rate": 0.0,
+            "mean_score": 0.11299999999999999
+          }
+        }
+      }
+    }
+  }
+}

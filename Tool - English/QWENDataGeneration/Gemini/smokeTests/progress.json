@@ -1,0 +1,17 @@
+{
+  "requests": {
+    "2026-11-30:gemini-3.5-flash-lite": 5
+  },
+  "successful_requests": 4,
+  "failed_requests": 1,
+  "duplicate_rejections": 0,
+  "invalid_rejections": 0,
+  "quota_exhausted": false,
+  "per_class": {
+    "Original": 5,
+    "Hide": 5,
+    "HideSmart": 5,
+    "NoHide": 5
+  },
+  "elapsed_seconds": 49.54699999999866
+}

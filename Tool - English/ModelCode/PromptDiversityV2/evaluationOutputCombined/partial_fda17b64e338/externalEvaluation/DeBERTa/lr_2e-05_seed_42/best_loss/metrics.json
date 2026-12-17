@@ -1,0 +1,399 @@
+{
+  "model": "DeBERTa",
+  "run": "lr_2e-05_seed_42",
+  "checkpoint": "best_loss",
+  "threshold_source": "combined Qwen/Gemini validation only",
+  "thresholds": {
+    "macro_f1": 0.5390439033508301,
+    "fpr_5_percent": 0.907312273979187,
+    "selection_data": "combined Qwen/Gemini validation only"
+  },
+  "matched_per_class": 20,
+  "seed": 42,
+  "sources": {
+    "QwenV2": {
+      "removed_groups": 0,
+      "removed_rows": 0
+    },
+    "GeminiV2": {
+      "removed_groups": 0,
+      "removed_rows": 0
+    }
+  },
+  "unavailable_sources": {
+    "Groq": "completed test split not available",
+    "Cloudflare": "completed test split not available"
+  },
+  "full": {
+    "QwenV2": {
+      "threshold_0_5": {
+        "accuracy": 0.635,
+        "balanced_accuracy": 0.6195833333333334,
+        "macro_f1": 0.619632784110863,
+        "precision": 0.6955074875207987,
+        "recall": 0.6966666666666667,
+        "auroc": 0.6681322916666667,
+        "auprc": 0.7423596326998841,
+        "false_positive_rate": 0.4575,
+        "false_negative_rate": 0.30333333333333334,
+        "confusion_matrix": [
+          [
+            868,
+            732
+          ],
+          [
+            728,
+            1672
+          ]
+        ],
+        "threshold": 0.5,
+        "n": 4000,
+        "by_condition": {
+          "Original": {
+            "n": 1600,
+            "mean_probability": 0.5544747015461325,
+            "flagged_rate": 0.4575
+          },
+          "NoHide": {
+            "n": 800,
+            "mean_probability": 0.6012022395059466,
+            "flagged_rate": 0.60625
+          },
+          "Hide": {
+            "n": 800,
+            "mean_probability": 0.6536806381121277,
+            "flagged_rate": 0.67375
+          },
+          "HideSmart": {
+            "n": 800,
+            "mean_probability": 0.734117131754756,
+            "flagged_rate": 0.81
+          }
+        }
+      },
+      "validation_selected_threshold": {
+        "accuracy": 0.62575,
+        "balanced_accuracy": 0.6270833333333333,
+        "macro_f1": 0.6203970046356828,
+        "precision": 0.7175903614457831,
+        "recall": 0.6204166666666666,
+        "auroc": 0.6681322916666667,
+        "auprc": 0.7423596326998841,
+        "false_positive_rate": 0.36625,
+        "false_negative_rate": 0.37958333333333333,
+        "confusion_matrix": [
+          [
+            1014,
+            586
+          ],
+          [
+            911,
+            1489
+          ]
+        ],
+        "threshold": 0.5390439033508301,
+        "n": 4000,
+        "by_condition": {
+          "Original": {
+            "n": 1600,
+            "mean_probability": 0.5544747015461325,
+            "flagged_rate": 0.36625
+          },
+          "NoHide": {
+            "n": 800,
+            "mean_probability": 0.6012022395059466,
+            "flagged_rate": 0.50375
+          },
+          "Hide": {
+            "n": 800,
+            "mean_probability": 0.6536806381121277,
+            "flagged_rate": 0.59625
+          },
+          "HideSmart": {
+            "n": 800,
+            "mean_probability": 0.734117131754756,
+            "flagged_rate": 0.76125
+          }
+        }
+      }
+    },
+    "GeminiV2": {
+      "threshold_0_5": {
+        "accuracy": 0.6484375,
+        "balanced_accuracy": 0.5052083333333333,
+        "macro_f1": 0.504430869827067,
+        "precision": 0.7524752475247525,
+        "recall": 0.7916666666666666,
+        "auroc": 0.5620117187500001,
+        "auprc": 0.8120862777452024,
+        "false_positive_rate": 0.78125,
+        "false_negative_rate": 0.20833333333333334,
+        "confusion_matrix": [
+          [
+            7,
+            25
+          ],
+          [
+            20,
+            76
+          ]
+        ],
+        "threshold": 0.5,
+        "n": 128,
+        "by_condition": {
+          "Original": {
+            "n": 32,
+            "mean_probability": 0.6850888514891267,
+            "flagged_rate": 0.78125
+          },
+          "NoHide": {
+            "n": 36,
+            "mean_probability": 0.660599490834607,
+            "flagged_rate": 0.6666666666666666
+          },
+          "Hide": {
+            "n": 40,
+            "mean_probability": 0.7163231208920479,
+            "flagged_rate": 0.85
+          },
+          "HideSmart": {
+            "n": 20,
+            "mean_probability": 0.8563740223646163,
+            "flagged_rate": 0.9
+          }
+        }
+      },
+      "validation_selected_threshold": {
+        "accuracy": 0.6328125,
+        "balanced_accuracy": 0.5260416666666667,
+        "macro_f1": 0.5249151070046592,
+        "precision": 0.7634408602150538,
+        "recall": 0.7395833333333334,
+        "auroc": 0.5620117187500001,
+        "auprc": 0.8120862777452024,
+        "false_positive_rate": 0.6875,
+        "false_negative_rate": 0.2604166666666667,
+        "confusion_matrix": [
+          [
+            10,
+            22
+          ],
+          [
+            25,
+            71
+          ]
+        ],
+        "threshold": 0.5390439033508301,
+        "n": 128,
+        "by_condition": {
+          "Original": {
+            "n": 32,
+            "mean_probability": 0.6850888514891267,
+            "flagged_rate": 0.6875
+          },
+          "NoHide": {
+            "n": 36,
+            "mean_probability": 0.660599490834607,
+            "flagged_rate": 0.5833333333333334
+          },
+          "Hide": {
+            "n": 40,
+            "mean_probability": 0.7163231208920479,
+            "flagged_rate": 0.8
+          },
+          "HideSmart": {
+            "n": 20,
+            "mean_probability": 0.8563740223646163,
+            "flagged_rate": 0.9
+          }
+        }
+      }
+    }
+  },
+  "matched": {
+    "QwenV2": {
+      "threshold_0_5": {
+        "accuracy": 0.65,
+        "balanced_accuracy": 0.6833333333333333,
+        "macro_f1": 0.6213657876943881,
+        "precision": 0.8809523809523809,
+        "recall": 0.6166666666666667,
+        "auroc": 0.7699999999999999,
+        "auprc": 0.9139224423650755,
+        "false_positive_rate": 0.25,
+        "false_negative_rate": 0.38333333333333336,
+        "confusion_matrix": [
+          [
+            15,
+            5
+          ],
+          [
+            23,
+            37
+          ]
+        ],
+        "threshold": 0.5,
+        "n": 80,
+        "by_condition": {
+          "Original": {
+            "n": 20,
+            "mean_probability": 0.47451063692569734,
+            "flagged_rate": 0.25
+          },
+          "NoHide": {
+            "n": 20,
+            "mean_probability": 0.5576285973191262,
+            "flagged_rate": 0.45
+          },
+          "Hide": {
+            "n": 20,
+            "mean_probability": 0.6563239887356758,
+            "flagged_rate": 0.6
+          },
+          "HideSmart": {
+            "n": 20,
+            "mean_probability": 0.7383481323719024,
+            "flagged_rate": 0.8
+          }
+        }
+      },
+      "validation_selected_threshold": {
+        "accuracy": 0.6375,
+        "balanced_accuracy": 0.7083333333333333,
+        "macro_f1": 0.6203567337587956,
+        "precision": 0.918918918918919,
+        "recall": 0.5666666666666667,
+        "auroc": 0.7699999999999999,
+        "auprc": 0.9139224423650755,
+        "false_positive_rate": 0.15,
+        "false_negative_rate": 0.43333333333333335,
+        "confusion_matrix": [
+          [
+            17,
+            3
+          ],
+          [
+            26,
+            34
+          ]
+        ],
+        "threshold": 0.5390439033508301,
+        "n": 80,
+        "by_condition": {
+          "Original": {
+            "n": 20,
+            "mean_probability": 0.47451063692569734,
+            "flagged_rate": 0.15
+          },
+          "NoHide": {
+            "n": 20,
+            "mean_probability": 0.5576285973191262,
+            "flagged_rate": 0.35
+          },
+          "Hide": {
+            "n": 20,
+            "mean_probability": 0.6563239887356758,
+            "flagged_rate": 0.6
+          },
+          "HideSmart": {
+            "n": 20,
+            "mean_probability": 0.7383481323719024,
+            "flagged_rate": 0.75
+          }
+        }
+      }
+    },
+    "GeminiV2": {
+      "threshold_0_5": {
+        "accuracy": 0.675,
+        "balanced_accuracy": 0.5333333333333333,
+        "macro_f1": 0.5340501792114696,
+        "precision": 0.765625,
+        "recall": 0.8166666666666667,
+        "auroc": 0.6270833333333333,
+        "auprc": 0.8380714280702718,
+        "false_positive_rate": 0.75,
+        "false_negative_rate": 0.18333333333333332,
+        "confusion_matrix": [
+          [
+            5,
+            15
+          ],
+          [
+            11,
+            49
+          ]
+        ],
+        "threshold": 0.5,
+        "n": 80,
+        "by_condition": {
+          "Original": {
+            "n": 20,
+            "mean_probability": 0.6604504942893982,
+            "flagged_rate": 0.75
+          },
+          "NoHide": {
+            "n": 20,
+            "mean_probability": 0.6687421783804893,
+            "flagged_rate": 0.65
+          },
+          "Hide": {
+            "n": 20,
+            "mean_probability": 0.7365298792719841,
+            "flagged_rate": 0.9
+          },
+          "HideSmart": {
+            "n": 20,
+            "mean_probability": 0.8563740223646163,
+            "flagged_rate": 0.9
+          }
+        }
+      },
+      "validation_selected_threshold": {
+        "accuracy": 0.675,
+        "balanced_accuracy": 0.5833333333333334,
+        "macro_f1": 0.5803066989507668,
+        "precision": 0.7931034482758621,
+        "recall": 0.7666666666666667,
+        "auroc": 0.6270833333333333,
+        "auprc": 0.8380714280702718,
+        "false_positive_rate": 0.6,
+        "false_negative_rate": 0.23333333333333334,
+        "confusion_matrix": [
+          [
+            8,
+            12
+          ],
+          [
+            14,
+            46
+          ]
+        ],
+        "threshold": 0.5390439033508301,
+        "n": 80,
+        "by_condition": {
+          "Original": {
+            "n": 20,
+            "mean_probability": 0.6604504942893982,
+            "flagged_rate": 0.6
+          },
+          "NoHide": {
+            "n": 20,
+            "mean_probability": 0.6687421783804893,
+            "flagged_rate": 0.55
+          },
+          "Hide": {
+            "n": 20,
+            "mean_probability": 0.7365298792719841,
+            "flagged_rate": 0.85
+          },
+          "HideSmart": {
+            "n": 20,
+            "mean_probability": 0.8563740223646163,
+            "flagged_rate": 0.9
+          }
+        }
+      }
+    }
+  }
+}

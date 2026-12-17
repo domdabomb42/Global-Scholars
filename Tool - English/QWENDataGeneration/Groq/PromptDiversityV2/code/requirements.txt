@@ -1,0 +1,2 @@
+groq>=0.30
+-r ../../../code/requirements.txt

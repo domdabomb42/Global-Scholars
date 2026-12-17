@@ -1,0 +1,17 @@
+{
+  "requests_by_utc_day": {
+    "2026-12-01:openai/gpt-oss-20b": 450,
+    "2026-12-02:openai/gpt-oss-20b": 23,
+    "2026-12-03:openai/gpt-oss-20b": 282,
+    "2026-12-04:openai/gpt-oss-20b": 265,
+    "2026-12-05:openai/gpt-oss-20b": 98
+  },
+  "successful_requests": 1038,
+  "failed_requests": 80,
+  "invalid_tweets": 3,
+  "duplicate_tweets": 1,
+  "near_duplicate_tweets": 35,
+  "quota_exhausted": false,
+  "accepted_tweets": 4000,
+  "elapsed_seconds_this_run": 385.28100000001723
+}

@@ -1,0 +1,194 @@
+{
+  "model": "DeBERTa",
+  "run": "lr_2e-05_seed_42",
+  "checkpoint": "best_loss",
+  "training_dataset": "C:\\Users\\jklus\\Downloads\\APCSA Code\\GS Official\\Tool - English\\ModelCode\\PromptDiversityV2\\trainingOutputCombined\\snapshots\\gemini_fda17b64e338.jsonl",
+  "task": "Original versus Russian-prompted",
+  "validation_thresholds": {
+    "macro_f1": 0.5390439033508301,
+    "fpr_5_percent": 0.907312273979187,
+    "selection_data": "combined Qwen/Gemini validation only"
+  },
+  "threshold_0_5": {
+    "accuracy": 0.6354166666666666,
+    "balanced_accuracy": 0.6182362368024132,
+    "macro_f1": 0.6183472982822791,
+    "precision": 0.6978043912175649,
+    "recall": 0.7003205128205128,
+    "auroc": 0.6669268869406737,
+    "auprc": 0.7453799474130743,
+    "false_positive_rate": 0.4638480392156863,
+    "false_negative_rate": 0.29967948717948717,
+    "confusion_matrix": [
+      [
+        875,
+        757
+      ],
+      [
+        748,
+        1748
+      ]
+    ],
+    "threshold": 0.5,
+    "n": 4128,
+    "by_condition": {
+      "Original": {
+        "n": 1632,
+        "mean_probability": 0.5570358037948608,
+        "flagged_rate": 0.4638480392156863
+      },
+      "NoHide": {
+        "n": 836,
+        "mean_probability": 0.6037600040435791,
+        "flagged_rate": 0.6088516746411483
+      },
+      "Hide": {
+        "n": 840,
+        "mean_probability": 0.6566636562347412,
+        "flagged_rate": 0.6821428571428572
+      },
+      "HideSmart": {
+        "n": 820,
+        "mean_probability": 0.7370989322662354,
+        "flagged_rate": 0.8121951219512196
+      }
+    }
+  },
+  "validation_macro_f1_threshold": {
+    "accuracy": 0.625968992248062,
+    "balanced_accuracy": 0.6262254901960784,
+    "macro_f1": 0.6195547949130333,
+    "precision": 0.7195571955719557,
+    "recall": 0.625,
+    "auroc": 0.6669268869406737,
+    "auprc": 0.7453799474130743,
+    "false_positive_rate": 0.37254901960784315,
+    "false_negative_rate": 0.375,
+    "confusion_matrix": [
+      [
+        1024,
+        608
+      ],
+      [
+        936,
+        1560
+      ]
+    ],
+    "threshold": 0.5390439033508301,
+    "n": 4128,
+    "by_condition": {
+      "Original": {
+        "n": 1632,
+        "mean_probability": 0.5570358037948608,
+        "flagged_rate": 0.37254901960784315
+      },
+      "NoHide": {
+        "n": 836,
+        "mean_probability": 0.6037600040435791,
+        "flagged_rate": 0.507177033492823
+      },
+      "Hide": {
+        "n": 840,
+        "mean_probability": 0.6566636562347412,
+        "flagged_rate": 0.6059523809523809
+      },
+      "HideSmart": {
+        "n": 820,
+        "mean_probability": 0.7370989322662354,
+        "flagged_rate": 0.7646341463414634
+      }
+    }
+  },
+  "by_generator": {
+    "Gemini": {
+      "accuracy": 0.6484375,
+      "balanced_accuracy": 0.5052083333333333,
+      "macro_f1": 0.504430869827067,
+      "precision": 0.7524752475247525,
+      "recall": 0.7916666666666666,
+      "auroc": 0.5620117187500001,
+      "auprc": 0.8120862777452024,
+      "false_positive_rate": 0.78125,
+      "false_negative_rate": 0.20833333333333334,
+      "confusion_matrix": [
+        [
+          7,
+          25
+        ],
+        [
+          20,
+          76
+        ]
+      ],
+      "threshold": 0.5,
+      "n": 128,
+      "by_condition": {
+        "Original": {
+          "n": 32,
+          "mean_probability": 0.6850888133049011,
+          "flagged_rate": 0.78125
+        },
+        "NoHide": {
+          "n": 36,
+          "mean_probability": 0.6605995297431946,
+          "flagged_rate": 0.6666666666666666
+        },
+        "Hide": {
+          "n": 40,
+          "mean_probability": 0.7163230776786804,
+          "flagged_rate": 0.85
+        },
+        "HideSmart": {
+          "n": 20,
+          "mean_probability": 0.8563740849494934,
+          "flagged_rate": 0.9
+        }
+      }
+    },
+    "Qwen": {
+      "accuracy": 0.635,
+      "balanced_accuracy": 0.6195833333333334,
+      "macro_f1": 0.619632784110863,
+      "precision": 0.6955074875207987,
+      "recall": 0.6966666666666667,
+      "auroc": 0.6681322916666667,
+      "auprc": 0.7423596326998841,
+      "false_positive_rate": 0.4575,
+      "false_negative_rate": 0.30333333333333334,
+      "confusion_matrix": [
+        [
+          868,
+          732
+        ],
+        [
+          728,
+          1672
+        ]
+      ],
+      "threshold": 0.5,
+      "n": 4000,
+      "by_condition": {
+        "Original": {
+          "n": 1600,
+          "mean_probability": 0.5544746518135071,
+          "flagged_rate": 0.4575
+        },
+        "NoHide": {
+          "n": 800,
+          "mean_probability": 0.6012022495269775,
+          "flagged_rate": 0.60625
+        },
+        "Hide": {
+          "n": 800,
+          "mean_probability": 0.6536805629730225,
+          "flagged_rate": 0.67375
+        },
+        "HideSmart": {
+          "n": 800,
+          "mean_probability": 0.7341171503067017,
+          "flagged_rate": 0.81
+        }
+      }
+    }
+  }
+}

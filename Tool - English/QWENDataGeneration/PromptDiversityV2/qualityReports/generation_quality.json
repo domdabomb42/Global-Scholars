@@ -1,0 +1,25 @@
+{
+  "rows": 28250,
+  "model": "qwen3.5:4b",
+  "by_role": {
+    "primaryEnglish": 25000,
+    "promptLanguageEvaluation": 3250
+  },
+  "by_condition": {
+    "Hide": 6000,
+    "HideSmart": 6000,
+    "NoHide": 6000,
+    "Original": 10250
+  },
+  "by_prompt_language": {
+    "Russian": 15750,
+    "English": 10250,
+    "Chinese": 750,
+    "Spanish": 750,
+    "Ukrainian": 750
+  },
+  "exact_duplicates": 0,
+  "cross_split_near_duplicates": 0,
+  "primary_families": 25,
+  "evaluation_families": 25
+}

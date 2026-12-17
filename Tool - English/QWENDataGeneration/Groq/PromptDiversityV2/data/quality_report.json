@@ -1,0 +1,40 @@
+{
+  "rows": 4000,
+  "classes": {
+    "Hide": 1000,
+    "HideSmart": 1000,
+    "NoHide": 1000,
+    "Original": 1000
+  },
+  "families": [
+    "TF-001",
+    "TF-002",
+    "TF-003",
+    "TF-004",
+    "TF-005",
+    "TF-006",
+    "TF-007",
+    "TF-008",
+    "TF-009",
+    "TF-010",
+    "TF-011",
+    "TF-012",
+    "TF-013",
+    "TF-014",
+    "TF-015",
+    "TF-016",
+    "TF-017",
+    "TF-018",
+    "TF-019",
+    "TF-020",
+    "TF-021",
+    "TF-022",
+    "TF-023",
+    "TF-024",
+    "TF-025"
+  ],
+  "workbook_sha256": "d2a9004c9320bfb4db164a60623bd54321005070738d890858ffa54669d4da30",
+  "all_output_english": true,
+  "duplicate_ids": 0,
+  "duplicate_texts": 0
+}

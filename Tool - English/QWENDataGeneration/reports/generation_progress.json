@@ -1,0 +1,17 @@
+{
+  "successful_requests": 403,
+  "failed_requests": 97,
+  "duplicate_rejections": 0,
+  "non_english_rejections": 1,
+  "malformed_rejections": 14,
+  "cross_split_near_rejections": 0,
+  "per_class": {
+    "Original": 1000,
+    "NoHide": 1000,
+    "Hide": 1000,
+    "HideSmart": 1000
+  },
+  "elapsed_seconds": 3094.6090000000004,
+  "new_tweets_this_run": 3210,
+  "tweets_per_second": 1.0372877478220994
+}

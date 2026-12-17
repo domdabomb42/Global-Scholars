@@ -1,0 +1,24 @@
+# Local environments and credentials
+.venv/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+Tool - English/keys.txt
+.env
+**/.env
+**/.env.*
+
+# Local bulk data and generated output
+/data/
+/results/
+*.parquet
+*.sqlite
+*.csv
+*.xlsx
+*.jsonl
+*.safetensors
+*.bin
+*.pt
+*.pth
+Tool - English/ModelCode/PromptDiversityV2/fourClassCombined/
+Tool - English/ModelCode/PromptDiversityV2/checkpointFixSmoke/

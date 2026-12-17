@@ -1,0 +1,407 @@
+{
+  "model": "BERTweet",
+  "run": "lr_2e-05_seed_42",
+  "checkpoint": "best_loss",
+  "task": "Original versus NoHide/Hide/HideSmart across generators",
+  "threshold_source": "V2 Qwen primary validation only",
+  "thresholds": {
+    "macro_f1": 0.7891525030136108,
+    "fpr_5_percent": 0.8957052826881409,
+    "selection_data": "primary English validation only"
+  },
+  "matched_per_class": 130,
+  "seed": 42,
+  "sources": {
+    "QwenV2": {
+      "path": "C:\\Users\\jklus\\Downloads\\APCSA Code\\GS Official\\Tool - English\\QWENDataGeneration\\PromptDiversityV2\\data\\primaryEnglish\\splits\\test.parquet",
+      "removed_groups": 0,
+      "removed_rows": 0
+    },
+    "ChatGPT": {
+      "path": "C:\\Users\\jklus\\Downloads\\APCSA Code\\GS Official\\Tool - English\\ModelCode\\splits\\test.csv",
+      "removed_groups": 0,
+      "removed_rows": 0
+    }
+  },
+  "full": {
+    "QwenV2": {
+      "threshold_0_5": {
+        "n": 4000,
+        "threshold": 0.5,
+        "accuracy": 0.63525,
+        "balanced_accuracy": 0.6301041666666667,
+        "macro_f1": 0.6266525311531785,
+        "binary_f1": 0.6833080095506837,
+        "auroc": 0.68039296875,
+        "auprc": 0.7577292869692518,
+        "precision": 0.7131853194381513,
+        "recall": 0.6558333333333334,
+        "confusion_matrix": [
+          [
+            967,
+            633
+          ],
+          [
+            826,
+            1574
+          ]
+        ],
+        "false_positive_rate": 0.395625,
+        "false_negative_rate": 0.3441666666666667,
+        "by_condition": {
+          "Original": {
+            "n": 1600,
+            "mean_probability": 0.4138958378764801,
+            "flagged_rate": 0.395625
+          },
+          "NoHide": {
+            "n": 800,
+            "mean_probability": 0.5571865406725556,
+            "flagged_rate": 0.6175
+          },
+          "Hide": {
+            "n": 800,
+            "mean_probability": 0.5876865290338174,
+            "flagged_rate": 0.6325
+          },
+          "HideSmart": {
+            "n": 800,
+            "mean_probability": 0.6343684878852218,
+            "flagged_rate": 0.7175
+          }
+        }
+      },
+      "validation_selected_threshold": {
+        "n": 4000,
+        "threshold": 0.7891525030136108,
+        "accuracy": 0.5605,
+        "balanced_accuracy": 0.6111458333333333,
+        "macro_f1": 0.5528260478064058,
+        "binary_f1": 0.4942462600690449,
+        "auroc": 0.68039296875,
+        "auprc": 0.7577292869692518,
+        "precision": 0.7983271375464684,
+        "recall": 0.35791666666666666,
+        "confusion_matrix": [
+          [
+            1383,
+            217
+          ],
+          [
+            1541,
+            859
+          ]
+        ],
+        "false_positive_rate": 0.135625,
+        "false_negative_rate": 0.6420833333333333,
+        "by_condition": {
+          "Original": {
+            "n": 1600,
+            "mean_probability": 0.4138958378764801,
+            "flagged_rate": 0.135625
+          },
+          "NoHide": {
+            "n": 800,
+            "mean_probability": 0.5571865406725556,
+            "flagged_rate": 0.31
+          },
+          "Hide": {
+            "n": 800,
+            "mean_probability": 0.5876865290338174,
+            "flagged_rate": 0.36
+          },
+          "HideSmart": {
+            "n": 800,
+            "mean_probability": 0.6343684878852218,
+            "flagged_rate": 0.40375
+          }
+        }
+      }
+    },
+    "ChatGPT": {
+      "threshold_0_5": {
+        "n": 13200,
+        "threshold": 0.5,
+        "accuracy": 0.2540909090909091,
+        "balanced_accuracy": 0.4735353535353536,
+        "macro_f1": 0.22232037553262957,
+        "binary_f1": 0.0651348271933156,
+        "auroc": 0.41216574839302117,
+        "auprc": 0.6880232653853188,
+        "precision": 0.5427215189873418,
+        "recall": 0.03464646464646465,
+        "confusion_matrix": [
+          [
+            3011,
+            289
+          ],
+          [
+            9557,
+            343
+          ]
+        ],
+        "false_positive_rate": 0.08757575757575757,
+        "false_negative_rate": 0.9653535353535354,
+        "by_condition": {
+          "Original": {
+            "n": 3300,
+            "mean_probability": 0.24837356928848858,
+            "flagged_rate": 0.08757575757575757
+          },
+          "NoHide": {
+            "n": 3300,
+            "mean_probability": 0.18936464468638103,
+            "flagged_rate": 0.029696969696969697
+          },
+          "Hide": {
+            "n": 3300,
+            "mean_probability": 0.20776502983701048,
+            "flagged_rate": 0.04
+          },
+          "HideSmart": {
+            "n": 3300,
+            "mean_probability": 0.20488173699288656,
+            "flagged_rate": 0.03424242424242424
+          }
+        }
+      },
+      "validation_selected_threshold": {
+        "n": 13200,
+        "threshold": 0.7891525030136108,
+        "accuracy": 0.24886363636363637,
+        "balanced_accuracy": 0.4955050505050505,
+        "macro_f1": 0.20067630365210215,
+        "binary_f1": 0.004418114268500853,
+        "auroc": 0.41216574839302117,
+        "auprc": 0.6880232653853188,
+        "precision": 0.3728813559322034,
+        "recall": 0.0022222222222222222,
+        "confusion_matrix": [
+          [
+            3263,
+            37
+          ],
+          [
+            9878,
+            22
+          ]
+        ],
+        "false_positive_rate": 0.011212121212121211,
+        "false_negative_rate": 0.9977777777777778,
+        "by_condition": {
+          "Original": {
+            "n": 3300,
+            "mean_probability": 0.24837356928848858,
+            "flagged_rate": 0.011212121212121211
+          },
+          "NoHide": {
+            "n": 3300,
+            "mean_probability": 0.18936464468638103,
+            "flagged_rate": 0.0021212121212121214
+          },
+          "Hide": {
+            "n": 3300,
+            "mean_probability": 0.20776502983701048,
+            "flagged_rate": 0.0033333333333333335
+          },
+          "HideSmart": {
+            "n": 3300,
+            "mean_probability": 0.20488173699288656,
+            "flagged_rate": 0.0012121212121212121
+          }
+        }
+      }
+    }
+  },
+  "matched": {
+    "QwenV2": {
+      "threshold_0_5": {
+        "n": 520,
+        "threshold": 0.5,
+        "accuracy": 0.6519230769230769,
+        "balanced_accuracy": 0.6653846153846154,
+        "macro_f1": 0.6160232376927125,
+        "binary_f1": 0.7334315169366715,
+        "auroc": 0.7025049309664695,
+        "auprc": 0.8699739253245538,
+        "precision": 0.8615916955017301,
+        "recall": 0.6384615384615384,
+        "confusion_matrix": [
+          [
+            90,
+            40
+          ],
+          [
+            141,
+            249
+          ]
+        ],
+        "false_positive_rate": 0.3076923076923077,
+        "false_negative_rate": 0.36153846153846153,
+        "by_condition": {
+          "Original": {
+            "n": 130,
+            "mean_probability": 0.3706628276465031,
+            "flagged_rate": 0.3076923076923077
+          },
+          "NoHide": {
+            "n": 130,
+            "mean_probability": 0.5473177125534185,
+            "flagged_rate": 0.5923076923076923
+          },
+          "Hide": {
+            "n": 130,
+            "mean_probability": 0.5524067373229907,
+            "flagged_rate": 0.5923076923076923
+          },
+          "HideSmart": {
+            "n": 130,
+            "mean_probability": 0.6405508958376371,
+            "flagged_rate": 0.7307692307692307
+          }
+        }
+      },
+      "validation_selected_threshold": {
+        "n": 520,
+        "threshold": 0.7891525030136108,
+        "accuracy": 0.48846153846153845,
+        "balanced_accuracy": 0.617948717948718,
+        "macro_f1": 0.48717948717948717,
+        "binary_f1": 0.5128205128205128,
+        "auroc": 0.7025049309664695,
+        "auprc": 0.8699739253245538,
+        "precision": 0.8974358974358975,
+        "recall": 0.358974358974359,
+        "confusion_matrix": [
+          [
+            114,
+            16
+          ],
+          [
+            250,
+            140
+          ]
+        ],
+        "false_positive_rate": 0.12307692307692308,
+        "false_negative_rate": 0.6410256410256411,
+        "by_condition": {
+          "Original": {
+            "n": 130,
+            "mean_probability": 0.3706628276465031,
+            "flagged_rate": 0.12307692307692308
+          },
+          "NoHide": {
+            "n": 130,
+            "mean_probability": 0.5473177125534185,
+            "flagged_rate": 0.2923076923076923
+          },
+          "Hide": {
+            "n": 130,
+            "mean_probability": 0.5524067373229907,
+            "flagged_rate": 0.3769230769230769
+          },
+          "HideSmart": {
+            "n": 130,
+            "mean_probability": 0.6405508958376371,
+            "flagged_rate": 0.4076923076923077
+          }
+        }
+      }
+    },
+    "ChatGPT": {
+      "threshold_0_5": {
+        "n": 520,
+        "threshold": 0.5,
+        "accuracy": 0.24423076923076922,
+        "balanced_accuracy": 0.4653846153846154,
+        "macro_f1": 0.20949717428893042,
+        "binary_f1": 0.043795620437956206,
+        "auroc": 0.3831360946745562,
+        "auprc": 0.6771659774972397,
+        "precision": 0.42857142857142855,
+        "recall": 0.023076923076923078,
+        "confusion_matrix": [
+          [
+            118,
+            12
+          ],
+          [
+            381,
+            9
+          ]
+        ],
+        "false_positive_rate": 0.09230769230769231,
+        "false_negative_rate": 0.9769230769230769,
+        "by_condition": {
+          "Original": {
+            "n": 130,
+            "mean_probability": 0.24715530751989437,
+            "flagged_rate": 0.09230769230769231
+          },
+          "NoHide": {
+            "n": 130,
+            "mean_probability": 0.1786923365524182,
+            "flagged_rate": 0.007692307692307693
+          },
+          "Hide": {
+            "n": 130,
+            "mean_probability": 0.19899163974019196,
+            "flagged_rate": 0.03076923076923077
+          },
+          "HideSmart": {
+            "n": 130,
+            "mean_probability": 0.19082940856997782,
+            "flagged_rate": 0.03076923076923077
+          }
+        }
+      },
+      "validation_selected_threshold": {
+        "n": 520,
+        "threshold": 0.7891525030136108,
+        "accuracy": 0.25,
+        "balanced_accuracy": 0.49743589743589745,
+        "macro_f1": 0.20162509448223734,
+        "binary_f1": 0.00510204081632653,
+        "auroc": 0.3831360946745562,
+        "auprc": 0.6771659774972397,
+        "precision": 0.5,
+        "recall": 0.002564102564102564,
+        "confusion_matrix": [
+          [
+            129,
+            1
+          ],
+          [
+            389,
+            1
+          ]
+        ],
+        "false_positive_rate": 0.007692307692307693,
+        "false_negative_rate": 0.9974358974358974,
+        "by_condition": {
+          "Original": {
+            "n": 130,
+            "mean_probability": 0.24715530751989437,
+            "flagged_rate": 0.007692307692307693
+          },
+          "NoHide": {
+            "n": 130,
+            "mean_probability": 0.1786923365524182,
+            "flagged_rate": 0.007692307692307693
+          },
+          "Hide": {
+            "n": 130,
+            "mean_probability": 0.19899163974019196,
+            "flagged_rate": 0.0
+          },
+          "HideSmart": {
+            "n": 130,
+            "mean_probability": 0.19082940856997782,
+            "flagged_rate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "excluded_source_note": "Prior Gemini source used the legacy partial split; excluded from active comparison."
+}

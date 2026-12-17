@@ -1,0 +1,21 @@
+{
+  "requests_by_utc_day": {
+    "2026-12-01:gemini-3.5-flash-lite": 200,
+    "2026-12-02:gemini-3.5-flash-lite": 164,
+    "2026-12-03:gemini-3.5-flash-lite": 83,
+    "2026-12-04:gemini-3.5-flash-lite": 153,
+    "2026-12-05:gemini-3.5-flash-lite": 12,
+    "2026-12-06:gemini-3.5-flash-lite": 12,
+    "2026-12-08:gemini-3.5-flash-lite": 12,
+    "2026-12-10:gemini-3.5-flash-lite": 12,
+    "2026-12-17:gemini-3.5-flash-lite": 14
+  },
+  "successful_requests": 629,
+  "failed_requests": 32,
+  "invalid_tweets": 1,
+  "duplicate_tweets": 65,
+  "near_duplicate_tweets": 60,
+  "quota_exhausted": false,
+  "accepted_tweets": 2051,
+  "elapsed_seconds_this_run": 133.31200000003446
+}

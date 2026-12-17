@@ -1,0 +1,49 @@
+{
+  "model": "BERTweet",
+  "base_checkpoint": "vinai/bertweet-base",
+  "seed": 42,
+  "learning_rate": 1e-05,
+  "max_epochs": 5,
+  "warmup_ratio": 0.06,
+  "weight_decay": 0.01,
+  "evaluation_steps": 100,
+  "checkpoint_steps": 100,
+  "early_stopping_patience": 3,
+  "early_stopping_threshold": 0.001,
+  "physical_batch_size": 4,
+  "gradient_accumulation": 8,
+  "balanced_epoch_exposures": {
+    "Original": 10000,
+    "NoHide": 3334,
+    "Hide": 3333,
+    "HideSmart": 3333
+  },
+  "class_weighting": false,
+  "train_rows": 17000,
+  "validation_rows": 4000,
+  "train_families": [
+    "TF-002",
+    "TF-003",
+    "TF-006",
+    "TF-007",
+    "TF-010",
+    "TF-011",
+    "TF-012",
+    "TF-013",
+    "TF-014",
+    "TF-015",
+    "TF-016",
+    "TF-017",
+    "TF-018",
+    "TF-019",
+    "TF-020",
+    "TF-022",
+    "TF-023"
+  ],
+  "validation_families": [
+    "TF-005",
+    "TF-008",
+    "TF-024",
+    "TF-025"
+  ]
+}

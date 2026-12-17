@@ -1,0 +1,124 @@
+{
+  "source_rows": {
+    "original": 22000,
+    "nohide": 22000,
+    "hide": 22000,
+    "HideSmart": 22000
+  },
+  "unique_ids": 22000,
+  "base_subtopics": 440,
+  "categories": 22,
+  "issues": [],
+  "exact_duplicate_rows": 20,
+  "exact_duplicate_texts": 10,
+  "contradictory_label_texts": 10,
+  "contradictory_label_rows": 20,
+  "duplicates_by_condition": {
+    "nohide": 7,
+    "hide": 10,
+    "HideSmart": 3
+  },
+  "split_base_subtopics": {
+    "train": 308,
+    "validation": 66,
+    "test": 66
+  },
+  "split_rows": {
+    "test": 13200,
+    "train": 61600,
+    "validation": 13200
+  },
+  "split_class_counts": {
+    "train": {
+      "original": 15400,
+      "nohide": 15400,
+      "hide": 15400,
+      "HideSmart": 15400
+    },
+    "validation": {
+      "original": 3300,
+      "nohide": 3300,
+      "hide": 3300,
+      "HideSmart": 3300
+    },
+    "test": {
+      "original": 3300,
+      "nohide": 3300,
+      "hide": 3300,
+      "HideSmart": 3300
+    }
+  },
+  "split_category_counts": {
+    "train": {
+      "AI": 3000,
+      "BRICS": 2600,
+      "Czech Republic": 2800,
+      "Genghis Khan": 2800,
+      "Grocery Shopping": 2600,
+      "Indianapolis": 3600,
+      "Iran": 1800,
+      "Israel": 3400,
+      "Jimmy Carter": 3600,
+      "NATO": 2200,
+      "Nationalism": 1600,
+      "Puyi": 2800,
+      "Riemann Hypothesis": 3200,
+      "SEC Football": 2600,
+      "Space Race": 3200,
+      "St. Petersburg": 3000,
+      "Taiwan": 2600,
+      "Trump": 3200,
+      "Ukraine": 2600,
+      "WW2": 2800,
+      "War Crimes": 3000,
+      "Winnie the Pooh": 2600
+    },
+    "validation": {
+      "BRICS": 1000,
+      "Czech Republic": 600,
+      "Genghis Khan": 600,
+      "Grocery Shopping": 200,
+      "Indianapolis": 200,
+      "Iran": 1000,
+      "Israel": 600,
+      "NATO": 600,
+      "Nationalism": 2000,
+      "Puyi": 600,
+      "Riemann Hypothesis": 600,
+      "SEC Football": 600,
+      "Space Race": 200,
+      "St. Petersburg": 400,
+      "Taiwan": 1000,
+      "Trump": 600,
+      "Ukraine": 200,
+      "WW2": 1000,
+      "War Crimes": 600,
+      "Winnie the Pooh": 600
+    },
+    "test": {
+      "AI": 1000,
+      "BRICS": 400,
+      "Czech Republic": 600,
+      "Genghis Khan": 600,
+      "Grocery Shopping": 1200,
+      "Indianapolis": 200,
+      "Iran": 1200,
+      "Jimmy Carter": 400,
+      "NATO": 1200,
+      "Nationalism": 400,
+      "Puyi": 600,
+      "Riemann Hypothesis": 200,
+      "SEC Football": 800,
+      "Space Race": 600,
+      "St. Petersburg": 600,
+      "Taiwan": 400,
+      "Trump": 200,
+      "Ukraine": 1200,
+      "WW2": 200,
+      "War Crimes": 400,
+      "Winnie the Pooh": 800
+    }
+  },
+  "largest_duplicate_connected_component": 1,
+  "seed": 42
+}

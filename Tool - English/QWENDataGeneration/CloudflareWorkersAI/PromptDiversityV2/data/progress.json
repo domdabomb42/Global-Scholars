@@ -1,0 +1,19 @@
+{
+  "requests_by_utc_day": {
+    "2026-12-01:@cf/zai-org/glm-4.7-flash": 200,
+    "2026-12-02:@cf/zai-org/glm-4.7-flash": 100,
+    "2026-12-03:@cf/zai-org/glm-4.7-flash": 106,
+    "2026-12-04:@cf/zai-org/glm-4.7-flash": 100,
+    "2026-12-05:@cf/zai-org/glm-4.7-flash": 161,
+    "2026-12-06:@cf/zai-org/glm-4.7-flash": 200,
+    "2026-12-08:@cf/zai-org/glm-4.7-flash": 274
+  },
+  "successful_requests": 1113,
+  "failed_requests": 26,
+  "invalid_tweets": 23,
+  "duplicate_tweets": 15,
+  "near_duplicate_tweets": 102,
+  "quota_exhausted": false,
+  "accepted_tweets": 4000,
+  "elapsed_seconds_this_run": 1974.2029999999795
+}
