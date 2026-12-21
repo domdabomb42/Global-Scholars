@@ -1,0 +1,12 @@
+{
+  "cross_model_exact_duplicate_extra_rows": 0,
+  "cross_model_near_duplicate_pairs": 5,
+  "missing_leakage_checks": [],
+  "models": {
+    "gpt-4.1-2025-04-14": 1000,
+    "gpt-4o-2024-08-06": 1000,
+    "gpt-4o-mini-2024-07-18": 1000,
+    "gpt-5.1-2025-11-13": 1000
+  },
+  "rows": 4000
+}

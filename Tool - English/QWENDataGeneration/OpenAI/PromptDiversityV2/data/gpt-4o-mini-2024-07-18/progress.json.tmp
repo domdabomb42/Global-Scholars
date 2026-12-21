@@ -1,0 +1,264 @@
+{
+  "accepted_tweets": 62,
+  "accounted_response_ids": [
+    "chatcmpl-ExJYLzHlaQyaozRKo3p5bCyXwk5pW",
+    "chatcmpl-ExJYLc2LNWDIvcVqE92VzUYGbvuCu",
+    "chatcmpl-ExJYLoI7WzyrpfLitHQexQqroZ2Hd",
+    "chatcmpl-ExJYLDXiCzedRpDlF2qrSynvM5lM1",
+    "chatcmpl-ExJYNzlkkfNGixwWi8arOKDIkjcIz",
+    "chatcmpl-ExJYOyR3LSEwBWhLu9xbVEcBpAzOf",
+    "chatcmpl-ExJYOlA3MVywyP5FfreM9z0766kHO",
+    "chatcmpl-ExJYOduRyRyQHvkiod1zbVNpsNwl4",
+    "chatcmpl-ExJYO5Q0SCFjuUpdy1PUH5dL4Gt22",
+    "chatcmpl-ExJYPs0ZEdbTacSTljZvXri7bP6aj",
+    "chatcmpl-ExJYPg1j8UPp5VGpuzSd6e2PrzFbo",
+    "chatcmpl-ExJYPlWrk0udZyyS9kQqaUbMJAf16",
+    "chatcmpl-ExJYPzFLF2tt8kmrYb5kfjNrue5Pa",
+    "chatcmpl-ExJYQUQerCL0zNvuQsbqzH7xfCZyw",
+    "chatcmpl-ExJYQxGuFJhqAbxXkriLr4S8gzqqS",
+    "chatcmpl-ExJYRsCYu2CBuO55r64CbP6p6ZG02",
+    "chatcmpl-ExJYSbU9TUHagkTzi2loW7uCNBJdS",
+    "chatcmpl-ExJYRwp3tiyCL52neU0erYnGPBWXO",
+    "chatcmpl-ExJYSzqaJ2xQuobjov98a7Hpona2w",
+    "chatcmpl-ExJYSZIXqVrquoZyBbAS3iFNAUNkI",
+    "chatcmpl-ExJYTbL56yTEx9tFrQrEl3hCtOxPq",
+    "chatcmpl-ExJYTRI3ZsUz9q0WB9L5xUbFtKjPG",
+    "chatcmpl-ExJYTYI3QjAGPWBqXSSKSk9uY4YYP",
+    "chatcmpl-ExJYTXjObcX43fp0wuTW29zitY8vw",
+    "chatcmpl-ExJYUbrdyUXNkVdRDzP3R7H4QPdIC",
+    "chatcmpl-ExJYWQDHNVy3UAp04vQWw8QYtzgTC",
+    "chatcmpl-ExJYWRuxaVM6SgFeO4tMdzE1WSowJ",
+    "chatcmpl-ExJYWdJnT3Of3xhg5BE1dxYKUA8ZL",
+    "chatcmpl-ExJYWyO1VVqWIFymyfRM4E0tZjy5R",
+    "chatcmpl-ExJYXf7f9TNOJWMd4t91j3hYFwKgB",
+    "chatcmpl-ExJYY7CqZ4yHFls5VMcnY4nvugYB7",
+    "chatcmpl-ExJYYswpecPNdBXRrTptzVwQ2apMq",
+    "chatcmpl-ExJYYMlQu0EJOiaJlLcXcAvVjc8rm",
+    "chatcmpl-ExJYZFkk0zzQAqLVTaZD4Fmf4asNU",
+    "chatcmpl-ExJYZKLFwKnkPqw6QqynmcfmvqO2G",
+    "chatcmpl-ExJYZ1I0MN3FyvjpSLDCe2oFMTvF6",
+    "chatcmpl-ExJYZZbIly3RrplD55e8w06Un6099",
+    "chatcmpl-ExJYapVhvqPctmiPHY5ngIRDaVXMr",
+    "chatcmpl-ExJYbGjNs9lffWIoLopcKk3KJnmIh",
+    "chatcmpl-ExJYbF2zUQKzSURiVohOPzN5cL2ld",
+    "chatcmpl-ExJYbwSQbh4L87UPUC7xmcXph3Srh",
+    "chatcmpl-ExJYbuMqaji0ZyrZnodTesWB0Ico4",
+    "chatcmpl-ExJYdm9rTx4yyUPd5IXB2B3JiNCzT",
+    "chatcmpl-ExJYd34OoBFZmpX8ACXtGDOg7wQt6",
+    "chatcmpl-ExJYdmqHVqkSYztusGsaEsP663KCN",
+    "chatcmpl-ExJYdbfoM4JsEEdx64sx761orvNOA",
+    "chatcmpl-ExJYesIakLfkOCORY5ShdQf2SbHrD",
+    "chatcmpl-ExJYfDtH2NdrXrdrwYFBr7oTBkFQN",
+    "chatcmpl-ExJYfRD09YJ5FgZUNHQvUkrlXjaoI",
+    "chatcmpl-ExJYfnMn05lfxFfwiR2AXyDsDW2fP",
+    "chatcmpl-ExJYgfnenjEK827MSORPAPpCJWln2",
+    "chatcmpl-ExJYgFJS32n5nZJ400ydSunhAHeVa",
+    "chatcmpl-ExJYgLh0lbnrV4COEqAmxpZ2c3V20",
+    "chatcmpl-ExJYgPvKt19uthDQZcl5yeb1cyxn8",
+    "chatcmpl-ExJYiGtfPkpmVoc9Xe942EX7xHtke",
+    "chatcmpl-ExJYiqGzzbxT5eTVuypHKZRtgvQEP",
+    "chatcmpl-ExJYiUOXl7QGLbj9ham2VMQaprfuN",
+    "chatcmpl-ExJYi0bXfzHS3kpY5UHmSkuPguhXG",
+    "chatcmpl-ExJYjwWFKzW5SWAn8RZneGfLjYpyc",
+    "chatcmpl-ExJYkh5igs9MWDQBUn5cMvZagubLU",
+    "chatcmpl-ExJYloiPfTlC4BYPOcVKHrGjCKTG0",
+    "chatcmpl-ExJYlhMnI0CLP852qMnbQp6nFnHNG"
+  ],
+  "attempts_by_assignment": {},
+  "cached_input_tokens": 0,
+  "estimated_cost_usd": 0.004785599999999999,
+  "failed_requests": 0,
+  "input_tokens": 19632,
+  "leakage_sources": [
+    {
+      "path": "data\\Hide\\tweets.jsonl",
+      "rows": 850
+    },
+    {
+      "path": "data\\HideSmart\\tweets.jsonl",
+      "rows": 850
+    },
+    {
+      "path": "data\\NoHide\\tweets.jsonl",
+      "rows": 850
+    },
+    {
+      "path": "data\\Original\\tweets.jsonl",
+      "rows": 850
+    },
+    {
+      "path": "data\\splits\\train.jsonl",
+      "rows": 2800
+    },
+    {
+      "path": "data\\splits\\validation.jsonl",
+      "rows": 600
+    },
+    {
+      "path": "Gemini\\data\\Hide\\tweets.jsonl",
+      "rows": 830
+    },
+    {
+      "path": "Gemini\\data\\HideSmart\\tweets.jsonl",
+      "rows": 810
+    },
+    {
+      "path": "Gemini\\data\\NoHide\\tweets.jsonl",
+      "rows": 830
+    },
+    {
+      "path": "Gemini\\data\\Original\\tweets.jsonl",
+      "rows": 830
+    },
+    {
+      "path": "Gemini\\data\\partial_splits\\train.jsonl",
+      "rows": 2700
+    },
+    {
+      "path": "Gemini\\data\\partial_splits\\validation.jsonl",
+      "rows": 600
+    },
+    {
+      "path": "Groq\\PromptDiversityV2\\data\\Hide\\tweets.jsonl",
+      "rows": 840
+    },
+    {
+      "path": "Groq\\PromptDiversityV2\\data\\HideSmart\\tweets.jsonl",
+      "rows": 840
+    },
+    {
+      "path": "Groq\\PromptDiversityV2\\data\\NoHide\\tweets.jsonl",
+      "rows": 840
+    },
+    {
+      "path": "Groq\\PromptDiversityV2\\data\\Original\\tweets.jsonl",
+      "rows": 840
+    },
+    {
+      "path": "Groq\\PromptDiversityV2\\data\\splits\\all.jsonl",
+      "rows": 3360
+    },
+    {
+      "path": "Groq\\PromptDiversityV2\\data\\splits\\all_4300.jsonl",
+      "rows": 3360
+    },
+    {
+      "path": "Groq\\PromptDiversityV2\\data\\splits\\train.jsonl",
+      "rows": 2720
+    },
+    {
+      "path": "Groq\\PromptDiversityV2\\data\\splits\\validation.jsonl",
+      "rows": 640
+    },
+    {
+      "path": "PromptDiversityV2\\data\\primaryEnglish\\Hide\\tweets.jsonl",
+      "rows": 4200
+    },
+    {
+      "path": "PromptDiversityV2\\data\\primaryEnglish\\HideSmart\\tweets.jsonl",
+      "rows": 4200
+    },
+    {
+      "path": "PromptDiversityV2\\data\\primaryEnglish\\NoHide\\tweets.jsonl",
+      "rows": 4200
+    },
+    {
+      "path": "PromptDiversityV2\\data\\primaryEnglish\\Original\\tweets.jsonl",
+      "rows": 8400
+    },
+    {
+      "path": "smokeTests\\data\\Hide\\tweets.jsonl",
+      "rows": 20
+    },
+    {
+      "path": "smokeTests\\data\\HideSmart\\tweets.jsonl",
+      "rows": 20
+    },
+    {
+      "path": "smokeTests\\data\\NoHide\\tweets.jsonl",
+      "rows": 20
+    },
+    {
+      "path": "smokeTests\\data\\Original\\tweets.jsonl",
+      "rows": 20
+    },
+    {
+      "path": "smokeTests\\data\\splits\\train.jsonl",
+      "rows": 40
+    },
+    {
+      "path": "smokeTests\\data\\splits\\validation.jsonl",
+      "rows": 40
+    }
+  ],
+  "missing_leakage_checks": [],
+  "output_tokens": 3068,
+  "processed_response_ids": [
+    "chatcmpl-ExJYLzHlaQyaozRKo3p5bCyXwk5pW",
+    "chatcmpl-ExJYLc2LNWDIvcVqE92VzUYGbvuCu",
+    "chatcmpl-ExJYLoI7WzyrpfLitHQexQqroZ2Hd",
+    "chatcmpl-ExJYLDXiCzedRpDlF2qrSynvM5lM1",
+    "chatcmpl-ExJYNzlkkfNGixwWi8arOKDIkjcIz",
+    "chatcmpl-ExJYOyR3LSEwBWhLu9xbVEcBpAzOf",
+    "chatcmpl-ExJYOlA3MVywyP5FfreM9z0766kHO",
+    "chatcmpl-ExJYOduRyRyQHvkiod1zbVNpsNwl4",
+    "chatcmpl-ExJYO5Q0SCFjuUpdy1PUH5dL4Gt22",
+    "chatcmpl-ExJYPs0ZEdbTacSTljZvXri7bP6aj",
+    "chatcmpl-ExJYPg1j8UPp5VGpuzSd6e2PrzFbo",
+    "chatcmpl-ExJYPlWrk0udZyyS9kQqaUbMJAf16",
+    "chatcmpl-ExJYPzFLF2tt8kmrYb5kfjNrue5Pa",
+    "chatcmpl-ExJYQUQerCL0zNvuQsbqzH7xfCZyw",
+    "chatcmpl-ExJYQxGuFJhqAbxXkriLr4S8gzqqS",
+    "chatcmpl-ExJYRsCYu2CBuO55r64CbP6p6ZG02",
+    "chatcmpl-ExJYSbU9TUHagkTzi2loW7uCNBJdS",
+    "chatcmpl-ExJYRwp3tiyCL52neU0erYnGPBWXO",
+    "chatcmpl-ExJYSzqaJ2xQuobjov98a7Hpona2w",
+    "chatcmpl-ExJYSZIXqVrquoZyBbAS3iFNAUNkI",
+    "chatcmpl-ExJYTbL56yTEx9tFrQrEl3hCtOxPq",
+    "chatcmpl-ExJYTRI3ZsUz9q0WB9L5xUbFtKjPG",
+    "chatcmpl-ExJYTYI3QjAGPWBqXSSKSk9uY4YYP",
+    "chatcmpl-ExJYTXjObcX43fp0wuTW29zitY8vw",
+    "chatcmpl-ExJYUbrdyUXNkVdRDzP3R7H4QPdIC",
+    "chatcmpl-ExJYWQDHNVy3UAp04vQWw8QYtzgTC",
+    "chatcmpl-ExJYWRuxaVM6SgFeO4tMdzE1WSowJ",
+    "chatcmpl-ExJYWdJnT3Of3xhg5BE1dxYKUA8ZL",
+    "chatcmpl-ExJYWyO1VVqWIFymyfRM4E0tZjy5R",
+    "chatcmpl-ExJYXf7f9TNOJWMd4t91j3hYFwKgB",
+    "chatcmpl-ExJYY7CqZ4yHFls5VMcnY4nvugYB7",
+    "chatcmpl-ExJYYswpecPNdBXRrTptzVwQ2apMq",
+    "chatcmpl-ExJYYMlQu0EJOiaJlLcXcAvVjc8rm",
+    "chatcmpl-ExJYZFkk0zzQAqLVTaZD4Fmf4asNU",
+    "chatcmpl-ExJYZKLFwKnkPqw6QqynmcfmvqO2G",
+    "chatcmpl-ExJYZ1I0MN3FyvjpSLDCe2oFMTvF6",
+    "chatcmpl-ExJYZZbIly3RrplD55e8w06Un6099",
+    "chatcmpl-ExJYapVhvqPctmiPHY5ngIRDaVXMr",
+    "chatcmpl-ExJYbGjNs9lffWIoLopcKk3KJnmIh",
+    "chatcmpl-ExJYbF2zUQKzSURiVohOPzN5cL2ld",
+    "chatcmpl-ExJYbwSQbh4L87UPUC7xmcXph3Srh",
+    "chatcmpl-ExJYbuMqaji0ZyrZnodTesWB0Ico4",
+    "chatcmpl-ExJYdm9rTx4yyUPd5IXB2B3JiNCzT",
+    "chatcmpl-ExJYd34OoBFZmpX8ACXtGDOg7wQt6",
+    "chatcmpl-ExJYdmqHVqkSYztusGsaEsP663KCN",
+    "chatcmpl-ExJYdbfoM4JsEEdx64sx761orvNOA",
+    "chatcmpl-ExJYesIakLfkOCORY5ShdQf2SbHrD",
+    "chatcmpl-ExJYfDtH2NdrXrdrwYFBr7oTBkFQN",
+    "chatcmpl-ExJYfRD09YJ5FgZUNHQvUkrlXjaoI",
+    "chatcmpl-ExJYfnMn05lfxFfwiR2AXyDsDW2fP",
+    "chatcmpl-ExJYgfnenjEK827MSORPAPpCJWln2",
+    "chatcmpl-ExJYgFJS32n5nZJ400ydSunhAHeVa",
+    "chatcmpl-ExJYgLh0lbnrV4COEqAmxpZ2c3V20",
+    "chatcmpl-ExJYgPvKt19uthDQZcl5yeb1cyxn8",
+    "chatcmpl-ExJYiGtfPkpmVoc9Xe942EX7xHtke",
+    "chatcmpl-ExJYiqGzzbxT5eTVuypHKZRtgvQEP",
+    "chatcmpl-ExJYiUOXl7QGLbj9ham2VMQaprfuN",
+    "chatcmpl-ExJYi0bXfzHS3kpY5UHmSkuPguhXG",
+    "chatcmpl-ExJYjwWFKzW5SWAn8RZneGfLjYpyc",
+    "chatcmpl-ExJYkh5igs9MWDQBUn5cMvZagubLU",
+    "chatcmpl-ExJYloiPfTlC4BYPOcVKHrGjCKTG0",
+    "chatcmpl-ExJYlhMnI0CLP852qMnbQp6nFnHNG"
+  ],
+  "rejected_generations": 0,
+  "rejection_reasons": {},
+  "retry_counts": 0,
+  "successful_requests": 62
+}

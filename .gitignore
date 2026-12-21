@@ -22,3 +22,7 @@ Tool - English/keys.txt
 *.pth
 Tool - English/ModelCode/PromptDiversityV2/fourClassCombined/
 Tool - English/ModelCode/PromptDiversityV2/checkpointFixSmoke/
+Tool - English/AuthenticTweets/*.tgz
+Tool - English/AuthenticTweets/*.zip
+Tool - English/ModelCode/5class/smoke/
+Tool - English/ModelCode/5class/run/

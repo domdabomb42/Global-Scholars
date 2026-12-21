@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "sample_size": 5000,
+  "first_partition": 1000,
+  "reserved_partition": 4000,
+  "source_url": "https://www.cs.cmu.edu/~ark/GeoText/GeoText.2010-10-12.tgz",
+  "source_sha256": "99acfe2f9ee187fc2c139810d6e298852e328898506989bcdcf1089a445dc596",
+  "boundary_url": "https://www2.census.gov/geo/tiger/GENZ2023/kml/cb_2023_us_state_500k.zip",
+  "boundary_sha256": "bc12ece447d0612b903af50bbe5280519f2e693bbdce2c704d5d1656fa6372bb",
+  "english_rule": "langdetect top language en with probability >= 0.90 after removing handles and URLs",
+  "geography_rule": "first account coordinate and current message coordinate inside a Census 2023 state/DC polygon",
+  "sampling_rule": "uniform reservoir of 20,000 geography/spam/duplicate-filtered texts; English filter; seeded shuffle and first 5,000. Conditional on at least 5,000 English rows, selection is uniform over all English-eligible texts.",
+  "counts": {
+    "source_rows": 377616,
+    "retweet": 50789,
+    "prefilter_eligible": 280290,
+    "too_little_language_evidence": 32783,
+    "hashtag_or_mention_burst": 2309,
+    "outside_us": 10346,
+    "obvious_promotion": 925,
+    "repetitive_text": 52,
+    "duplicate": 122,
+    "language_candidates": 20000,
+    "candidate_not_confident_english": 5619,
+    "candidate_confident_english": 14381
+  },
+  "unique_sample_accounts": 3590
+}

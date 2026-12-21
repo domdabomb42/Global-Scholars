@@ -1,0 +1,26 @@
+{
+  "model": "DeBERTa v3 base, fine-tuned four-class combined run",
+  "checkpoint": "C:\\Users\\jklus\\Downloads\\APCSA Code\\GS Official\\Tool - English\\ModelCode\\PromptDiversityV2\\fourClassCombined\\run\\seed_42_3a8e491aed01_fc394e289f19\\DeBERTa\\model",
+  "checkpoint_sha256": "f1115f96e0c316d55dd1d8b15e3f1f17b5aa19d5fbf9db38d44beab1ef50e5ef",
+  "sample_sha256": "ae198c1c2f48874f56fc5ebb6ff8452d2c7d3bec80daf2e8c8691c3182e5fd54",
+  "n": 1000,
+  "device": "cuda",
+  "prediction_counts": {
+    "NoHide": 550,
+    "HideSmart": 270,
+    "Hide": 115,
+    "Original": 65
+  },
+  "binary_prediction_counts": {
+    "non-Original": 967,
+    "Original": 33
+  },
+  "mean_probabilities": {
+    "Original": 0.12673440042417497,
+    "NoHide": 0.37746535847475754,
+    "Hide": 0.2534341639075428,
+    "HideSmart": 0.2423660776107572
+  },
+  "mean_probability_non_Original": 0.8732655999930575,
+  "interpretation": "Unlabeled authentic tweets: these are model outputs, not accuracy measurements. The model was trained on generated tweets and has no human-authored class."
+}

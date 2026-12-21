@@ -1,0 +1,71 @@
+{
+  "input_hash": "3a8e491aed01",
+  "language_input_hash": "fc394e289f19",
+  "seed": 42,
+  "epochs": 2,
+  "learning_rate": 2e-05,
+  "classes_trained": [
+    "Original",
+    "NoHide",
+    "Hide",
+    "HideSmart"
+  ],
+  "evaluation_only_class": "otherLanguages",
+  "row_counts": {
+    "train": {
+      "Cloudflare:Hide": 680,
+      "Cloudflare:HideSmart": 680,
+      "Cloudflare:NoHide": 680,
+      "Cloudflare:Original": 680,
+      "Gemini:Hide": 312,
+      "Gemini:HideSmart": 368,
+      "Gemini:NoHide": 391,
+      "Gemini:Original": 344,
+      "Groq:Hide": 680,
+      "Groq:HideSmart": 680,
+      "Groq:NoHide": 680,
+      "Groq:Original": 680,
+      "Qwen:Hide": 3400,
+      "Qwen:HideSmart": 3400,
+      "Qwen:NoHide": 3400,
+      "Qwen:Original": 6800
+    },
+    "validation": {
+      "Cloudflare:Hide": 160,
+      "Cloudflare:HideSmart": 160,
+      "Cloudflare:NoHide": 160,
+      "Cloudflare:Original": 160,
+      "Gemini:Hide": 72,
+      "Gemini:HideSmart": 60,
+      "Gemini:NoHide": 108,
+      "Gemini:Original": 60,
+      "Groq:Hide": 160,
+      "Groq:HideSmart": 160,
+      "Groq:NoHide": 160,
+      "Groq:Original": 160,
+      "Qwen:Hide": 800,
+      "Qwen:HideSmart": 800,
+      "Qwen:NoHide": 800,
+      "Qwen:Original": 1600
+    },
+    "test": {
+      "Cloudflare:Hide": 160,
+      "Cloudflare:HideSmart": 160,
+      "Cloudflare:NoHide": 160,
+      "Cloudflare:Original": 160,
+      "Gemini:Hide": 108,
+      "Gemini:HideSmart": 64,
+      "Gemini:NoHide": 92,
+      "Gemini:Original": 72,
+      "Groq:Hide": 160,
+      "Groq:HideSmart": 160,
+      "Groq:NoHide": 160,
+      "Groq:Original": 160,
+      "Qwen:Hide": 800,
+      "Qwen:HideSmart": 800,
+      "Qwen:NoHide": 800,
+      "Qwen:Original": 1600
+    }
+  },
+  "other_languages_rows": 510
+}

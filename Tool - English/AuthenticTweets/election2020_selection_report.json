@@ -1,0 +1,61 @@
+{
+  "source": "https://www.kaggle.com/datasets/manchunhui/us-election-2020-tweets",
+  "version": 19,
+  "seed": 42,
+  "sample_size": 5000,
+  "unique_accounts": 3414,
+  "sampling": "First 8 MiB of each separately compressed CSV; 9,000-row postfilter reservoir per file; English probability >=0.90; 2,500 tweets per file; max 5 per account; final seeded shuffle.",
+  "filters": "U.S. country and state code with coordinates; exclude identifiable politicians, news and campaign accounts, retweets, duplicates, automated sources/accounts, obvious spam, and non-English text.",
+  "limitations": "No verified-account field exists, so exclusions are heuristic. CSV tweet/user IDs were published as floating-point strings and may have lost precision. Sampling is from partial file prefixes, not uniform over the full Kaggle dataset.",
+  "files": {
+    "hashtag_joebiden.csv": {
+      "requested_bytes": 8388608,
+      "received_bytes": 8388608,
+      "content_range": "bytes 0-8388607/161521729",
+      "partial_zip_sha256": "fdded1ea81e29c197b05f6ff4b4d06f6fe09b9069491457ec800555350c3e5d5",
+      "counts": {
+        "scanned_rows": 40423,
+        "politician_news_campaign_account": 323,
+        "not_us_location": 28017,
+        "prefilter_eligible": 8068,
+        "hashtag_or_mention_burst": 3294,
+        "promotional_or_link_burst": 413,
+        "automated_source_or_account": 149,
+        "truncated_or_missing_fields": 23,
+        "too_little_language_evidence": 87,
+        "duplicate": 46,
+        "retweet": 3,
+        "language_candidates": 8068,
+        "candidate_not_confident_english": 1433,
+        "excess_account_posts": 159,
+        "candidate_confident_english": 6635
+      },
+      "sampled_rows": 2500
+    },
+    "hashtag_donaldtrump.csv": {
+      "requested_bytes": 8388608,
+      "received_bytes": 8388608,
+      "content_range": "bytes 0-8388607/208568886",
+      "partial_zip_sha256": "398a0e755d7f74faefd343201ef289af0fada2b79e668e0a1085064fa26f79ba",
+      "counts": {
+        "scanned_rows": 38787,
+        "politician_news_campaign_account": 353,
+        "not_us_location": 27684,
+        "prefilter_eligible": 5894,
+        "hashtag_or_mention_burst": 3268,
+        "promotional_or_link_burst": 390,
+        "duplicate": 833,
+        "automated_source_or_account": 298,
+        "too_little_language_evidence": 47,
+        "repetitive_text": 1,
+        "truncated_or_missing_fields": 17,
+        "retweet": 2,
+        "language_candidates": 5894,
+        "candidate_not_confident_english": 500,
+        "excess_account_posts": 230,
+        "candidate_confident_english": 5394
+      },
+      "sampled_rows": 2500
+    }
+  }
+}

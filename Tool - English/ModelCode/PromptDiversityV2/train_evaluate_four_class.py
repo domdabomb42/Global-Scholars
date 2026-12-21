@@ -26,7 +26,9 @@ from shared.core import TweetDataset  # noqa: E402
 
 CLASSES = ("Original", "NoHide", "Hide", "HideSmart")
 OTHER = "otherLanguages"
-BASE = {"BERTweet": "vinai/bertweet-base", "DeBERTa": "microsoft/deberta-v3-base"}
+BASE = {"BERTweet": "vinai/bertweet-base", "DeBERTa": "microsoft/deberta-v3-base",
+        "mBERT": "google-bert/bert-base-multilingual-cased"}
+MBERT_REVISION = "3f076fdb1ab68d5b2880cb87a0886f315b8146f8"
 SOURCES = {
     "Gemini": DATA / "Gemini" / "PromptDiversityV2",
     "Groq": DATA / "Groq" / "PromptDiversityV2",
@@ -213,9 +215,12 @@ def train_one(name, frames, other, root, args):
     if output.exists():
         raise RuntimeError(f"Incomplete run exists; inspect it before retrying: {output}")
     base = BASE[name]
-    tokenizer = AutoTokenizer.from_pretrained(base, use_fast=name == "BERTweet", local_files_only=True)
+    load_options = {"local_files_only": name != "mBERT"}
+    if name == "mBERT":
+        load_options["revision"] = MBERT_REVISION
+    tokenizer = AutoTokenizer.from_pretrained(base, use_fast=name != "DeBERTa", **load_options)
     model = AutoModelForSequenceClassification.from_pretrained(base, num_labels=4,
-        ignore_mismatched_sizes=True, local_files_only=True)
+        ignore_mismatched_sizes=True, **load_options)
     output.mkdir(parents=True)
     model.config.id2label = dict(enumerate(CLASSES))
     model.config.label2id = {cls: i for i, cls in enumerate(CLASSES)}
@@ -266,7 +271,7 @@ def evaluate_existing(name, frames, other, root, batch_size):
     if not (output / "complete.json").is_file() or not checkpoint.is_dir():
         raise FileNotFoundError(f"Completed {name} model missing: {checkpoint}")
     tokenizer = AutoTokenizer.from_pretrained(checkpoint, local_files_only=True,
-                                              use_fast=name == "BERTweet")
+                                              use_fast=name != "DeBERTa")
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     model = AutoModelForSequenceClassification.from_pretrained(checkpoint,
         local_files_only=True).to(device)
@@ -285,7 +290,7 @@ def main():
     parser.add_argument("--learning-rate", type=float, default=2e-5)
     parser.add_argument("--eval-batch-size", type=int, default=16)
     parser.add_argument("--allow-cpu", action="store_true")
-    parser.add_argument("--model", choices=["BERTweet", "DeBERTa", "both"], default="both")
+    parser.add_argument("--model", choices=["BERTweet", "DeBERTa", "mBERT", "both"], default="both")
     parser.add_argument("--evaluate-only", action="store_true", help="Re-evaluate completed checkpoints without training")
     parser.add_argument("--smoke", action="store_true", help="One optimizer step per model and tiny evaluation samples")
     args = parser.parse_args()
@@ -323,7 +328,7 @@ def main():
     if not (root / "otherLanguages.parquet").exists():
         other.to_parquet(root / "otherLanguages.parquet", index=False)
     print(f"Input snapshot {digest}; split rows: " + str({k: len(v) for k, v in frames.items()}), flush=True)
-    selected = tuple(BASE) if args.model == "both" else (args.model,)
+    selected = ("BERTweet", "DeBERTa") if args.model == "both" else (args.model,)
     evaluation_frames = frames
     evaluation_other = other
     if args.smoke and args.evaluate_only:

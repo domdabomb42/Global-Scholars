@@ -1,0 +1,9 @@
+{
+  "model": "mBERT",
+  "base": "google-bert/bert-base-multilingual-cased",
+  "train_rows": 23855,
+  "validation_rows": 5580,
+  "test_rows": 5616,
+  "other_languages_rows": 510,
+  "smoke": false
+}

@@ -1,0 +1,2196 @@
+{
+  "seed": 42,
+  "smoke": false,
+  "synthetic_input_hash": "3a8e491aed01",
+  "authentic_input_sha256": "b5c0d37db7b0c785dfe4b8c26cbf23184b1b0658c986327f38e82fe2daecf2ef",
+  "cleaning_sha256": "1dc866bf5877dc9267f559dfe615a78ef9c80ca03e47c927077eee8e823639b3",
+  "overlap": {},
+  "near_similarity_threshold": 0.88,
+  "split_rule": "Existing account/task-family separated train and test splits",
+  "topic_method": "Lowercase alphabetic content words after stripping URLs, hashtags, mentions, digits, and punctuation; English stop words removed; heuristic multiword proper names added. This is a proxy for topic, not named-entity recognition.",
+  "interpretation": "Held-out predictive accuracy measures shortcut signals. High scores do not prove text copying, human authorship, or model accuracy on other datasets.",
+  "train_rows": 27354,
+  "test_rows": 6362,
+  "train_class_counts": {
+    "Original": 8504,
+    "NoHide": 5151,
+    "HideSmart": 5128,
+    "Hide": 5072,
+    "AuthenticAmerican": 3499
+  },
+  "test_class_counts": {
+    "Original": 1992,
+    "Hide": 1228,
+    "NoHide": 1212,
+    "HideSmart": 1184,
+    "AuthenticAmerican": 746
+  },
+  "majority_class_test_accuracy": 0.3131090851933354,
+  "models": {
+    "length": {
+      "accuracy": 0.31012260295504557,
+      "macro_f1": 0.3035001788530602,
+      "classification_report": {
+        "Original": {
+          "precision": 0.5054495912806539,
+          "recall": 0.18624497991967873,
+          "f1-score": 0.2721936903888481,
+          "support": 1992.0
+        },
+        "NoHide": {
+          "precision": 0.2732186732186732,
+          "recall": 0.45874587458745875,
+          "f1-score": 0.34246997228210657,
+          "support": 1212.0
+        },
+        "Hide": {
+          "precision": 0.25903614457831325,
+          "recall": 0.14006514657980457,
+          "f1-score": 0.18181818181818182,
+          "support": 1228.0
+        },
+        "HideSmart": {
+          "precision": 0.3064713064713065,
+          "recall": 0.4239864864864865,
+          "f1-score": 0.3557760453579022,
+          "support": 1184.0
+        },
+        "AuthenticAmerican": {
+          "precision": 0.2881487219209915,
+          "recall": 0.49865951742627346,
+          "f1-score": 0.36524300441826213,
+          "support": 746.0
+        },
+        "accuracy": 0.31012260295504557,
+        "macro avg": {
+          "precision": 0.32646488749398767,
+          "recall": 0.3415404009999404,
+          "f1-score": 0.3035001788530602,
+          "support": 6362.0
+        },
+        "weighted avg": {
+          "precision": 0.35113391649313896,
+          "recall": 0.31012260295504557,
+          "f1-score": 0.29460331404165446,
+          "support": 6362.0
+        }
+      },
+      "top_features_by_class": {
+        "Original": {
+          "positive": [
+            {
+              "feature": "characters",
+              "coefficient": 0.6215064437449036
+            },
+            {
+              "feature": "sentences",
+              "coefficient": 0.07234349325494435
+            },
+            {
+              "feature": "average_word_length",
+              "coefficient": -0.1169678999832194
+            },
+            {
+              "feature": "words",
+              "coefficient": -0.5809430496795984
+            }
+          ],
+          "negative": [
+            {
+              "feature": "words",
+              "coefficient": -0.5809430496795984
+            },
+            {
+              "feature": "average_word_length",
+              "coefficient": -0.1169678999832194
+            },
+            {
+              "feature": "sentences",
+              "coefficient": 0.07234349325494435
+            },
+            {
+              "feature": "characters",
+              "coefficient": 0.6215064437449036
+            }
+          ]
+        },
+        "NoHide": {
+          "positive": [
+            {
+              "feature": "characters",
+              "coefficient": 0.1310189275137923
+            },
+            {
+              "feature": "sentences",
+              "coefficient": 0.06300276799548686
+            },
+            {
+              "feature": "average_word_length",
+              "coefficient": -0.09821820027364056
+            },
+            {
+              "feature": "words",
+              "coefficient": -0.6163651714688236
+            }
+          ],
+          "negative": [
+            {
+              "feature": "words",
+              "coefficient": -0.6163651714688236
+            },
+            {
+              "feature": "average_word_length",
+              "coefficient": -0.09821820027364056
+            },
+            {
+              "feature": "sentences",
+              "coefficient": 0.06300276799548686
+            },
+            {
+              "feature": "characters",
+              "coefficient": 0.1310189275137923
+            }
+          ]
+        },
+        "Hide": {
+          "positive": [
+            {
+              "feature": "words",
+              "coefficient": 0.4470255987249375
+            },
+            {
+              "feature": "average_word_length",
+              "coefficient": 0.05417234284776669
+            },
+            {
+              "feature": "sentences",
+              "coefficient": -0.041752760141504704
+            },
+            {
+              "feature": "characters",
+              "coefficient": -0.746163663529886
+            }
+          ],
+          "negative": [
+            {
+              "feature": "characters",
+              "coefficient": -0.746163663529886
+            },
+            {
+              "feature": "sentences",
+              "coefficient": -0.041752760141504704
+            },
+            {
+              "feature": "average_word_length",
+              "coefficient": 0.05417234284776669
+            },
+            {
+              "feature": "words",
+              "coefficient": 0.4470255987249375
+            }
+          ]
+        },
+        "HideSmart": {
+          "positive": [
+            {
+              "feature": "words",
+              "coefficient": 0.6514180145535057
+            },
+            {
+              "feature": "sentences",
+              "coefficient": -0.10564223473268798
+            },
+            {
+              "feature": "average_word_length",
+              "coefficient": -0.213547429340113
+            },
+            {
+              "feature": "characters",
+              "coefficient": -0.5106110516933654
+            }
+          ],
+          "negative": [
+            {
+              "feature": "characters",
+              "coefficient": -0.5106110516933654
+            },
+            {
+              "feature": "average_word_length",
+              "coefficient": -0.213547429340113
+            },
+            {
+              "feature": "sentences",
+              "coefficient": -0.10564223473268798
+            },
+            {
+              "feature": "words",
+              "coefficient": 0.6514180145535057
+            }
+          ]
+        },
+        "AuthenticAmerican": {
+          "positive": [
+            {
+              "feature": "characters",
+              "coefficient": 0.5042493439645561
+            },
+            {
+              "feature": "average_word_length",
+              "coefficient": 0.3745611867492184
+            },
+            {
+              "feature": "words",
+              "coefficient": 0.09886460786998136
+            },
+            {
+              "feature": "sentences",
+              "coefficient": 0.012048733623751967
+            }
+          ],
+          "negative": [
+            {
+              "feature": "sentences",
+              "coefficient": 0.012048733623751967
+            },
+            {
+              "feature": "words",
+              "coefficient": 0.09886460786998136
+            },
+            {
+              "feature": "average_word_length",
+              "coefficient": 0.3745611867492184
+            },
+            {
+              "feature": "characters",
+              "coefficient": 0.5042493439645561
+            }
+          ]
+        }
+      }
+    },
+    "formatting": {
+      "accuracy": 0.4124489154353977,
+      "macro_f1": 0.4415307396009503,
+      "classification_report": {
+        "Original": {
+          "precision": 0.5557894736842105,
+          "recall": 0.26506024096385544,
+          "f1-score": 0.3589394969408566,
+          "support": 1992.0
+        },
+        "NoHide": {
+          "precision": 0.30950626381724394,
+          "recall": 0.3465346534653465,
+          "f1-score": 0.32697547683923706,
+          "support": 1212.0
+        },
+        "Hide": {
+          "precision": 0.3044117647058823,
+          "recall": 0.505700325732899,
+          "f1-score": 0.38004895960832313,
+          "support": 1228.0
+        },
+        "HideSmart": {
+          "precision": 0.38,
+          "recall": 0.36908783783783783,
+          "f1-score": 0.3744644387317909,
+          "support": 1184.0
+        },
+        "AuthenticAmerican": {
+          "precision": 0.7144508670520231,
+          "recall": 0.8284182305630027,
+          "f1-score": 0.7672253258845437,
+          "support": 746.0
+        },
+        "accuracy": 0.4124489154353977,
+        "macro avg": {
+          "precision": 0.452831673851872,
+          "recall": 0.46296025771258825,
+          "f1-score": 0.4415307396009503,
+          "support": 6362.0
+        },
+        "weighted avg": {
+          "precision": 0.44623895272006914,
+          "recall": 0.4124489154353977,
+          "f1-score": 0.4076890705442742,
+          "support": 6362.0
+        }
+      },
+      "top_features_by_class": {
+        "Original": {
+          "positive": [
+            {
+              "feature": "uppercase_letters",
+              "coefficient": 0.456094437967238
+            },
+            {
+              "feature": "emojis",
+              "coefficient": 0.14697926711429812
+            },
+            {
+              "feature": "punctuation_exclamation",
+              "coefficient": 0.12459091178877943
+            },
+            {
+              "feature": "punctuation_colon",
+              "coefficient": 0.12301041140896259
+            },
+            {
+              "feature": "punctuation_apostrophe",
+              "coefficient": 0.09741986053303846
+            },
+            {
+              "feature": "punctuation_question",
+              "coefficient": 0.04840977529522176
+            },
+            {
+              "feature": "punctuation_period",
+              "coefficient": 0.028653882621447097
+            },
+            {
+              "feature": "punctuation_semicolon",
+              "coefficient": 0.010926732675500287
+            },
+            {
+              "feature": "digits",
+              "coefficient": 0.00305291811334778
+            },
+            {
+              "feature": "leading_or_trailing_whitespace",
+              "coefficient": 0.0
+            }
+          ],
+          "negative": [
+            {
+              "feature": "uppercase_ratio",
+              "coefficient": -1.0052758988326178
+            },
+            {
+              "feature": "punctuation_quote",
+              "coefficient": -0.19410833253863316
+            },
+            {
+              "feature": "all_caps_words",
+              "coefficient": -0.10999472214311919
+            },
+            {
+              "feature": "punctuation_dash",
+              "coefficient": -0.0268538261684342
+            },
+            {
+              "feature": "punctuation_parenthesis",
+              "coefficient": -0.022010114933440624
+            },
+            {
+              "feature": "punctuation_comma",
+              "coefficient": -0.01478159529621354
+            },
+            {
+              "feature": "urls",
+              "coefficient": -0.008940089898867474
+            },
+            {
+              "feature": "spaces",
+              "coefficient": -0.0025779320706214677
+            },
+            {
+              "feature": "newlines",
+              "coefficient": 0.0
+            },
+            {
+              "feature": "hashtags",
+              "coefficient": 0.0
+            }
+          ]
+        },
+        "NoHide": {
+          "positive": [
+            {
+              "feature": "uppercase_letters",
+              "coefficient": 0.505626851118084
+            },
+            {
+              "feature": "emojis",
+              "coefficient": 0.20119421950983346
+            },
+            {
+              "feature": "punctuation_exclamation",
+              "coefficient": 0.17193251960228678
+            },
+            {
+              "feature": "all_caps_words",
+              "coefficient": 0.16026788240688658
+            },
+            {
+              "feature": "punctuation_quote",
+              "coefficient": 0.04657795927915184
+            },
+            {
+              "feature": "punctuation_colon",
+              "coefficient": 0.04520888666518504
+            },
+            {
+              "feature": "punctuation_period",
+              "coefficient": 0.024228438033667365
+            },
+            {
+              "feature": "punctuation_dash",
+              "coefficient": 0.019640253481239944
+            },
+            {
+              "feature": "punctuation_question",
+              "coefficient": 0.011247607560733053
+            },
+            {
+              "feature": "hashtags",
+              "coefficient": 0.0
+            }
+          ],
+          "negative": [
+            {
+              "feature": "uppercase_ratio",
+              "coefficient": -0.9902474165839019
+            },
+            {
+              "feature": "spaces",
+              "coefficient": -0.6703669005041161
+            },
+            {
+              "feature": "punctuation_semicolon",
+              "coefficient": -0.047338083922375714
+            },
+            {
+              "feature": "digits",
+              "coefficient": -0.04255076925740758
+            },
+            {
+              "feature": "punctuation_comma",
+              "coefficient": -0.016798568166066407
+            },
+            {
+              "feature": "punctuation_parenthesis",
+              "coefficient": -0.012480080110123602
+            },
+            {
+              "feature": "punctuation_apostrophe",
+              "coefficient": -0.009633410598877026
+            },
+            {
+              "feature": "urls",
+              "coefficient": -0.009532282386727865
+            },
+            {
+              "feature": "mentions",
+              "coefficient": 0.0
+            },
+            {
+              "feature": "newlines",
+              "coefficient": 0.0
+            }
+          ]
+        },
+        "Hide": {
+          "positive": [
+            {
+              "feature": "uppercase_letters",
+              "coefficient": 0.23413516361983697
+            },
+            {
+              "feature": "all_caps_words",
+              "coefficient": 0.1771729123003096
+            },
+            {
+              "feature": "punctuation_apostrophe",
+              "coefficient": 0.052288551407277874
+            },
+            {
+              "feature": "punctuation_period",
+              "coefficient": 0.04315352169983056
+            },
+            {
+              "feature": "punctuation_dash",
+              "coefficient": 0.02760743857209994
+            },
+            {
+              "feature": "repeated_whitespace",
+              "coefficient": 0.0
+            },
+            {
+              "feature": "tabs",
+              "coefficient": 0.0
+            },
+            {
+              "feature": "newlines",
+              "coefficient": 0.0
+            },
+            {
+              "feature": "mentions",
+              "coefficient": 0.0
+            },
+            {
+              "feature": "hashtags",
+              "coefficient": 0.0
+            }
+          ],
+          "negative": [
+            {
+              "feature": "uppercase_ratio",
+              "coefficient": -1.039643665128963
+            },
+            {
+              "feature": "spaces",
+              "coefficient": -0.44796582916324834
+            },
+            {
+              "feature": "punctuation_exclamation",
+              "coefficient": -0.13921032876718875
+            },
+            {
+              "feature": "digits",
+              "coefficient": -0.09341491103623409
+            },
+            {
+              "feature": "emojis",
+              "coefficient": -0.07136261531099942
+            },
+            {
+              "feature": "punctuation_parenthesis",
+              "coefficient": -0.0590731571612753
+            },
+            {
+              "feature": "punctuation_colon",
+              "coefficient": -0.05740526618942263
+            },
+            {
+              "feature": "punctuation_quote",
+              "coefficient": -0.035797484681890326
+            },
+            {
+              "feature": "punctuation_semicolon",
+              "coefficient": -0.03072076391672588
+            },
+            {
+              "feature": "punctuation_comma",
+              "coefficient": -0.02015943816673043
+            }
+          ]
+        },
+        "HideSmart": {
+          "positive": [
+            {
+              "feature": "all_caps_words",
+              "coefficient": 0.429738150748554
+            },
+            {
+              "feature": "spaces",
+              "coefficient": 0.40242854255489485
+            },
+            {
+              "feature": "punctuation_apostrophe",
+              "coefficient": 0.22416918385080317
+            },
+            {
+              "feature": "uppercase_ratio",
+              "coefficient": 0.16942161417756813
+            },
+            {
+              "feature": "punctuation_question",
+              "coefficient": 0.13056562677559297
+            },
+            {
+              "feature": "punctuation_comma",
+              "coefficient": 0.12994116709303988
+            },
+            {
+              "feature": "punctuation_semicolon",
+              "coefficient": 0.08133314647117947
+            },
+            {
+              "feature": "punctuation_quote",
+              "coefficient": 0.059805361555589825
+            },
+            {
+              "feature": "punctuation_dash",
+              "coefficient": 0.02276531978282288
+            },
+            {
+              "feature": "punctuation_colon",
+              "coefficient": 0.021982635864476976
+            }
+          ],
+          "negative": [
+            {
+              "feature": "uppercase_letters",
+              "coefficient": -1.7400302842299389
+            },
+            {
+              "feature": "digits",
+              "coefficient": -0.18471783466657218
+            },
+            {
+              "feature": "emojis",
+              "coefficient": -0.16312378995805155
+            },
+            {
+              "feature": "punctuation_exclamation",
+              "coefficient": -0.08548197966291933
+            },
+            {
+              "feature": "punctuation_parenthesis",
+              "coefficient": -0.0660078155832881
+            },
+            {
+              "feature": "punctuation_period",
+              "coefficient": -0.04477524496753789
+            },
+            {
+              "feature": "urls",
+              "coefficient": -0.008325926913933565
+            },
+            {
+              "feature": "newlines",
+              "coefficient": 0.0
+            },
+            {
+              "feature": "mentions",
+              "coefficient": 0.0
+            },
+            {
+              "feature": "repeated_whitespace",
+              "coefficient": 0.0
+            }
+          ]
+        },
+        "AuthenticAmerican": {
+          "positive": [
+            {
+              "feature": "uppercase_ratio",
+              "coefficient": 2.8657453663679253
+            },
+            {
+              "feature": "spaces",
+              "coefficient": 0.7184821191830915
+            },
+            {
+              "feature": "uppercase_letters",
+              "coefficient": 0.5441738315247855
+            },
+            {
+              "feature": "digits",
+              "coefficient": 0.3176305968468655
+            },
+            {
+              "feature": "punctuation_parenthesis",
+              "coefficient": 0.15957116778812847
+            },
+            {
+              "feature": "punctuation_quote",
+              "coefficient": 0.1235224963857718
+            },
+            {
+              "feature": "urls",
+              "coefficient": 0.03603182326924923
+            },
+            {
+              "feature": "mentions",
+              "coefficient": 0.0
+            },
+            {
+              "feature": "repeated_whitespace",
+              "coefficient": 0.0
+            },
+            {
+              "feature": "tabs",
+              "coefficient": 0.0
+            }
+          ],
+          "negative": [
+            {
+              "feature": "all_caps_words",
+              "coefficient": -0.6571842233126314
+            },
+            {
+              "feature": "punctuation_apostrophe",
+              "coefficient": -0.36424418519224494
+            },
+            {
+              "feature": "punctuation_question",
+              "coefficient": -0.17819977711153448
+            },
+            {
+              "feature": "punctuation_colon",
+              "coefficient": -0.13279666774920365
+            },
+            {
+              "feature": "emojis",
+              "coefficient": -0.11368708135508358
+            },
+            {
+              "feature": "punctuation_comma",
+              "coefficient": -0.07820156546403628
+            },
+            {
+              "feature": "punctuation_exclamation",
+              "coefficient": -0.07183112296096028
+            },
+            {
+              "feature": "punctuation_period",
+              "coefficient": -0.05126059738741625
+            },
+            {
+              "feature": "punctuation_dash",
+              "coefficient": -0.0431591856677325
+            },
+            {
+              "feature": "punctuation_semicolon",
+              "coefficient": -0.01420103130757851
+            }
+          ]
+        }
+      }
+    },
+    "combined_metadata": {
+      "accuracy": 0.4339830242062245,
+      "macro_f1": 0.46658185338743563,
+      "classification_report": {
+        "Original": {
+          "precision": 0.5641025641025641,
+          "recall": 0.3092369477911647,
+          "f1-score": 0.39948119325551235,
+          "support": 1992.0
+        },
+        "NoHide": {
+          "precision": 0.3254392666157372,
+          "recall": 0.35148514851485146,
+          "f1-score": 0.33796112653708843,
+          "support": 1212.0
+        },
+        "Hide": {
+          "precision": 0.3133218982275586,
+          "recall": 0.44625407166123776,
+          "f1-score": 0.3681558616056433,
+          "support": 1228.0
+        },
+        "HideSmart": {
+          "precision": 0.39142656359803235,
+          "recall": 0.4704391891891892,
+          "f1-score": 0.42731108553893365,
+          "support": 1184.0
+        },
+        "AuthenticAmerican": {
+          "precision": 0.7782002534854245,
+          "recall": 0.8230563002680965,
+          "f1-score": 0.8,
+          "support": 746.0
+        },
+        "accuracy": 0.4339830242062245,
+        "macro avg": {
+          "precision": 0.4744981092058634,
+          "recall": 0.48009433148490793,
+          "f1-score": 0.46658185338743563,
+          "support": 6362.0
+        },
+        "weighted avg": {
+          "precision": 0.46319874728925187,
+          "recall": 0.4339830242062245,
+          "f1-score": 0.4338584007635586,
+          "support": 6362.0
+        }
+      },
+      "top_features_by_class": {
+        "Original": {
+          "positive": [
+            {
+              "feature": "formatting:spaces",
+              "coefficient": 1.2671219170227923
+            },
+            {
+              "feature": "length:characters",
+              "coefficient": 0.5122729873436557
+            },
+            {
+              "feature": "length:sentences",
+              "coefficient": 0.2580142652535765
+            },
+            {
+              "feature": "formatting:punctuation_colon",
+              "coefficient": 0.11786516244676269
+            },
+            {
+              "feature": "formatting:punctuation_apostrophe",
+              "coefficient": 0.08868037479889976
+            },
+            {
+              "feature": "formatting:emojis",
+              "coefficient": 0.08073106436845631
+            },
+            {
+              "feature": "formatting:punctuation_dash",
+              "coefficient": 0.03166140841283791
+            },
+            {
+              "feature": "formatting:punctuation_exclamation",
+              "coefficient": 0.019225602903187294
+            },
+            {
+              "feature": "formatting:punctuation_semicolon",
+              "coefficient": 0.012655351976429573
+            },
+            {
+              "feature": "formatting:repeated_whitespace",
+              "coefficient": 0.0
+            }
+          ],
+          "negative": [
+            {
+              "feature": "length:words",
+              "coefficient": -1.6895275547581365
+            },
+            {
+              "feature": "formatting:uppercase_ratio",
+              "coefficient": -0.5238159910695445
+            },
+            {
+              "feature": "formatting:uppercase_letters",
+              "coefficient": -0.20055490359004707
+            },
+            {
+              "feature": "formatting:punctuation_period",
+              "coefficient": -0.1936514955492533
+            },
+            {
+              "feature": "formatting:punctuation_quote",
+              "coefficient": -0.18240491161063382
+            },
+            {
+              "feature": "formatting:digits",
+              "coefficient": -0.08034945159271968
+            },
+            {
+              "feature": "formatting:punctuation_question",
+              "coefficient": -0.06728169249130544
+            },
+            {
+              "feature": "formatting:all_caps_words",
+              "coefficient": -0.04268252231899644
+            },
+            {
+              "feature": "formatting:punctuation_parenthesis",
+              "coefficient": -0.023923720015071735
+            },
+            {
+              "feature": "formatting:punctuation_comma",
+              "coefficient": -0.017006972251261996
+            }
+          ]
+        },
+        "NoHide": {
+          "positive": [
+            {
+              "feature": "formatting:spaces",
+              "coefficient": 0.8881430249268295
+            },
+            {
+              "feature": "formatting:uppercase_letters",
+              "coefficient": 0.7294665794777374
+            },
+            {
+              "feature": "formatting:emojis",
+              "coefficient": 0.1600240249703882
+            },
+            {
+              "feature": "length:sentences",
+              "coefficient": 0.15829701326390624
+            },
+            {
+              "feature": "formatting:punctuation_exclamation",
+              "coefficient": 0.15106979377268953
+            },
+            {
+              "feature": "length:average_word_length",
+              "coefficient": 0.14633056797978294
+            },
+            {
+              "feature": "formatting:all_caps_words",
+              "coefficient": 0.1463162832004705
+            },
+            {
+              "feature": "formatting:punctuation_dash",
+              "coefficient": 0.09958669014128006
+            },
+            {
+              "feature": "formatting:punctuation_quote",
+              "coefficient": 0.060056545254620106
+            },
+            {
+              "feature": "formatting:punctuation_colon",
+              "coefficient": 0.05334137073235977
+            }
+          ],
+          "negative": [
+            {
+              "feature": "formatting:uppercase_ratio",
+              "coefficient": -1.1637421452067347
+            },
+            {
+              "feature": "length:words",
+              "coefficient": -0.9523995313035354
+            },
+            {
+              "feature": "length:characters",
+              "coefficient": -0.7348380803392025
+            },
+            {
+              "feature": "formatting:digits",
+              "coefficient": -0.09128955478702297
+            },
+            {
+              "feature": "formatting:punctuation_period",
+              "coefficient": -0.048990770371887996
+            },
+            {
+              "feature": "formatting:punctuation_question",
+              "coefficient": -0.038645294715536495
+            },
+            {
+              "feature": "formatting:punctuation_semicolon",
+              "coefficient": -0.03539097954973291
+            },
+            {
+              "feature": "formatting:punctuation_apostrophe",
+              "coefficient": -0.010803433734480561
+            },
+            {
+              "feature": "formatting:urls",
+              "coefficient": -0.007740644277609066
+            },
+            {
+              "feature": "formatting:punctuation_parenthesis",
+              "coefficient": -0.006255947055563929
+            }
+          ]
+        },
+        "Hide": {
+          "positive": [
+            {
+              "feature": "formatting:uppercase_letters",
+              "coefficient": 0.8112095579470981
+            },
+            {
+              "feature": "length:words",
+              "coefficient": 0.6624268625952375
+            },
+            {
+              "feature": "length:sentences",
+              "coefficient": 0.2608376431244785
+            },
+            {
+              "feature": "formatting:all_caps_words",
+              "coefficient": 0.16405209275060587
+            },
+            {
+              "feature": "length:average_word_length",
+              "coefficient": 0.07965430839591107
+            },
+            {
+              "feature": "formatting:punctuation_apostrophe",
+              "coefficient": 0.0649896318977931
+            },
+            {
+              "feature": "formatting:punctuation_dash",
+              "coefficient": 0.02582832218869859
+            },
+            {
+              "feature": "formatting:mentions",
+              "coefficient": 0.0
+            },
+            {
+              "feature": "formatting:newlines",
+              "coefficient": 0.0
+            },
+            {
+              "feature": "formatting:repeated_whitespace",
+              "coefficient": 0.0
+            }
+          ],
+          "negative": [
+            {
+              "feature": "formatting:uppercase_ratio",
+              "coefficient": -1.5128684986346692
+            },
+            {
+              "feature": "length:characters",
+              "coefficient": -0.8276768064343577
+            },
+            {
+              "feature": "formatting:spaces",
+              "coefficient": -0.5055643677830731
+            },
+            {
+              "feature": "formatting:punctuation_exclamation",
+              "coefficient": -0.23275216140137342
+            },
+            {
+              "feature": "formatting:punctuation_period",
+              "coefficient": -0.11795141285608605
+            },
+            {
+              "feature": "formatting:punctuation_question",
+              "coefficient": -0.1162206025754567
+            },
+            {
+              "feature": "formatting:digits",
+              "coefficient": -0.06072163309899534
+            },
+            {
+              "feature": "formatting:punctuation_parenthesis",
+              "coefficient": -0.04660879152241386
+            },
+            {
+              "feature": "formatting:punctuation_colon",
+              "coefficient": -0.04059883381405788
+            },
+            {
+              "feature": "formatting:emojis",
+              "coefficient": -0.03228094072819057
+            }
+          ]
+        },
+        "HideSmart": {
+          "positive": [
+            {
+              "feature": "length:words",
+              "coefficient": 2.324898391225146
+            },
+            {
+              "feature": "formatting:all_caps_words",
+              "coefficient": 0.43278799907733484
+            },
+            {
+              "feature": "length:sentences",
+              "coefficient": 0.2635173413620923
+            },
+            {
+              "feature": "formatting:punctuation_apostrophe",
+              "coefficient": 0.25393335994406707
+            },
+            {
+              "feature": "formatting:punctuation_comma",
+              "coefficient": 0.11581419010343824
+            },
+            {
+              "feature": "formatting:punctuation_quote",
+              "coefficient": 0.09944951268404693
+            },
+            {
+              "feature": "formatting:punctuation_semicolon",
+              "coefficient": 0.09868297296553936
+            },
+            {
+              "feature": "formatting:punctuation_colon",
+              "coefficient": 0.03995475422285066
+            },
+            {
+              "feature": "length:characters",
+              "coefficient": 0.033414992293038785
+            },
+            {
+              "feature": "formatting:punctuation_question",
+              "coefficient": 0.022321914685177646
+            }
+          ],
+          "negative": [
+            {
+              "feature": "formatting:spaces",
+              "coefficient": -2.192087179013701
+            },
+            {
+              "feature": "formatting:uppercase_letters",
+              "coefficient": -1.0647312591760152
+            },
+            {
+              "feature": "formatting:uppercase_ratio",
+              "coefficient": -0.5225208603561914
+            },
+            {
+              "feature": "length:average_word_length",
+              "coefficient": -0.3164838054100179
+            },
+            {
+              "feature": "formatting:punctuation_exclamation",
+              "coefficient": -0.21555700043123804
+            },
+            {
+              "feature": "formatting:punctuation_period",
+              "coefficient": -0.2149390189186345
+            },
+            {
+              "feature": "formatting:punctuation_dash",
+              "coefficient": -0.1143422298409227
+            },
+            {
+              "feature": "formatting:digits",
+              "coefficient": -0.052661624991311225
+            },
+            {
+              "feature": "formatting:punctuation_parenthesis",
+              "coefficient": -0.04489305666197408
+            },
+            {
+              "feature": "formatting:emojis",
+              "coefficient": -0.022733367312885278
+            }
+          ]
+        },
+        "AuthenticAmerican": {
+          "positive": [
+            {
+              "feature": "formatting:uppercase_ratio",
+              "coefficient": 3.722947495267137
+            },
+            {
+              "feature": "length:characters",
+              "coefficient": 1.0168269071368792
+            },
+            {
+              "feature": "formatting:punctuation_period",
+              "coefficient": 0.5755326976958827
+            },
+            {
+              "feature": "formatting:spaces",
+              "coefficient": 0.5423866048471496
+            },
+            {
+              "feature": "formatting:digits",
+              "coefficient": 0.28502226447003604
+            },
+            {
+              "feature": "formatting:punctuation_exclamation",
+              "coefficient": 0.2780137651567256
+            },
+            {
+              "feature": "formatting:punctuation_question",
+              "coefficient": 0.19982567509711788
+            },
+            {
+              "feature": "formatting:punctuation_parenthesis",
+              "coefficient": 0.1216815152550269
+            },
+            {
+              "feature": "length:average_word_length",
+              "coefficient": 0.09719948729849036
+            },
+            {
+              "feature": "formatting:urls",
+              "coefficient": 0.027879227553291905
+            }
+          ],
+          "negative": [
+            {
+              "feature": "length:sentences",
+              "coefficient": -0.9406662630040454
+            },
+            {
+              "feature": "formatting:all_caps_words",
+              "coefficient": -0.7004738527094103
+            },
+            {
+              "feature": "formatting:punctuation_apostrophe",
+              "coefficient": -0.39679993290627896
+            },
+            {
+              "feature": "length:words",
+              "coefficient": -0.3453981677587648
+            },
+            {
+              "feature": "formatting:uppercase_letters",
+              "coefficient": -0.27538997465877996
+            },
+            {
+              "feature": "formatting:emojis",
+              "coefficient": -0.18574078129775543
+            },
+            {
+              "feature": "formatting:punctuation_colon",
+              "coefficient": -0.1705624535879072
+            },
+            {
+              "feature": "formatting:punctuation_comma",
+              "coefficient": -0.10765254743562498
+            },
+            {
+              "feature": "formatting:punctuation_semicolon",
+              "coefficient": -0.06084017906911213
+            },
+            {
+              "feature": "formatting:punctuation_dash",
+              "coefficient": -0.04273419090189013
+            }
+          ]
+        }
+      }
+    },
+    "vocabulary_word_and_character_tfidf": {
+      "accuracy": 0.4575605155611443,
+      "macro_f1": 0.503022237686419,
+      "classification_report": {
+        "Original": {
+          "precision": 0.46880907372400754,
+          "recall": 0.37349397590361444,
+          "f1-score": 0.4157585917854149,
+          "support": 1992.0
+        },
+        "NoHide": {
+          "precision": 0.31239669421487604,
+          "recall": 0.3118811881188119,
+          "f1-score": 0.31213872832369943,
+          "support": 1212.0
+        },
+        "Hide": {
+          "precision": 0.27137254901960783,
+          "recall": 0.28175895765472314,
+          "f1-score": 0.2764682381142629,
+          "support": 1228.0
+        },
+        "HideSmart": {
+          "precision": 0.4521345407503234,
+          "recall": 0.5903716216216216,
+          "f1-score": 0.512087912087912,
+          "support": 1184.0
+        },
+        "AuthenticAmerican": {
+          "precision": 1.0,
+          "recall": 0.9973190348525469,
+          "f1-score": 0.9986577181208054,
+          "support": 746.0
+        },
+        "accuracy": 0.4575605155611443,
+        "macro avg": {
+          "precision": 0.5009425715417629,
+          "recall": 0.5109649556302636,
+          "f1-score": 0.503022237686419,
+          "support": 6362.0
+        },
+        "weighted avg": {
+          "precision": 0.4600857049184398,
+          "recall": 0.4575605155611443,
+          "f1-score": 0.4554097761080468,
+          "support": 6362.0
+        }
+      },
+      "top_features_by_class": {
+        "Original": {
+          "positive": [
+            {
+              "feature": "word:casual",
+              "coefficient": 1.907559175620662
+            },
+            {
+              "feature": "word:my",
+              "coefficient": 1.7183847844068694
+            },
+            {
+              "feature": "word:tool",
+              "coefficient": 1.6610515725479391
+            },
+            {
+              "feature": "word:unexpected ending",
+              "coefficient": 1.6432615287064691
+            },
+            {
+              "feature": "word:podcast",
+              "coefficient": 1.640338689078476
+            },
+            {
+              "feature": "char: i ",
+              "coefficient": 1.5070282660647394
+            },
+            {
+              "feature": "word:this weekend",
+              "coefficient": 1.3931646048369553
+            },
+            {
+              "feature": "word:delivery",
+              "coefficient": 1.356972864413166
+            },
+            {
+              "feature": "word:book",
+              "coefficient": 1.3428351520280666
+            },
+            {
+              "feature": "word:packing lesson",
+              "coefficient": 1.2780383153331378
+            }
+          ],
+          "negative": [
+            {
+              "feature": "word:trump",
+              "coefficient": -2.7178640575010826
+            },
+            {
+              "feature": "word:biden",
+              "coefficient": -2.08772382429568
+            },
+            {
+              "feature": "word:we",
+              "coefficient": -1.6554777018463127
+            },
+            {
+              "feature": "word:he",
+              "coefficient": -1.2739245570341426
+            },
+            {
+              "feature": "word:joebiden",
+              "coefficient": -1.2262178219021314
+            },
+            {
+              "feature": "word:our recent",
+              "coefficient": -1.1687587981918919
+            },
+            {
+              "feature": "char:rump",
+              "coefficient": -1.1340341673390604
+            },
+            {
+              "feature": "char:trump",
+              "coefficient": -1.110230632204562
+            },
+            {
+              "feature": "word:thing",
+              "coefficient": -1.0996338758980035
+            },
+            {
+              "feature": "char:bide",
+              "coefficient": -1.083107082506385
+            }
+          ]
+        },
+        "NoHide": {
+          "positive": [
+            {
+              "feature": "char:e! ",
+              "coefficient": 1.2583465903022755
+            },
+            {
+              "feature": "word:city",
+              "coefficient": 1.2497534965197545
+            },
+            {
+              "feature": "word:our",
+              "coefficient": 1.1628740253508731
+            },
+            {
+              "feature": "word:the satisfying",
+              "coefficient": 1.1379242399650782
+            },
+            {
+              "feature": "word:when rushing",
+              "coefficient": 1.0892540321219513
+            },
+            {
+              "feature": "word:that scene",
+              "coefficient": 1.0762232789974842
+            },
+            {
+              "feature": "word:magical",
+              "coefficient": 1.0058813142079068
+            },
+            {
+              "feature": "word:would you",
+              "coefficient": 0.9917972641902433
+            },
+            {
+              "feature": "word:on anki",
+              "coefficient": 0.9731331216829653
+            },
+            {
+              "feature": "word:my online",
+              "coefficient": 0.9462406894080267
+            }
+          ],
+          "negative": [
+            {
+              "feature": "word:trump",
+              "coefficient": -2.77230425962794
+            },
+            {
+              "feature": "word:biden",
+              "coefficient": -2.2115795217888357
+            },
+            {
+              "feature": "word:if",
+              "coefficient": -1.4098697116123846
+            },
+            {
+              "feature": "word:you",
+              "coefficient": -1.3406654615574263
+            },
+            {
+              "feature": "word:joebiden",
+              "coefficient": -1.327469552602711
+            },
+            {
+              "feature": "char:tru",
+              "coefficient": -1.3135414273037778
+            },
+            {
+              "feature": "char:\u2019s ",
+              "coefficient": -1.29047121903356
+            },
+            {
+              "feature": "char:rum",
+              "coefficient": -1.279754109545105
+            },
+            {
+              "feature": "word:on",
+              "coefficient": -1.2578201194394276
+            },
+            {
+              "feature": "char:ump",
+              "coefficient": -1.2413376155845088
+            }
+          ]
+        },
+        "Hide": {
+          "positive": [
+            {
+              "feature": "word:for low",
+              "coefficient": 1.1926016926415002
+            },
+            {
+              "feature": "word:secret to",
+              "coefficient": 1.1190009530571103
+            },
+            {
+              "feature": "word:that could",
+              "coefficient": 1.0204162648511146
+            },
+            {
+              "feature": "char:d ba",
+              "coefficient": 1.0014882479832836
+            },
+            {
+              "feature": "word:sent",
+              "coefficient": 0.9957428673692382
+            },
+            {
+              "feature": "char:ed.",
+              "coefficient": 0.9715904304756191
+            },
+            {
+              "feature": "word:small annoyance",
+              "coefficient": 0.9525488741617578
+            },
+            {
+              "feature": "word:with some",
+              "coefficient": 0.9386159975854995
+            },
+            {
+              "feature": "word:value",
+              "coefficient": 0.9332798184716437
+            },
+            {
+              "feature": "word:locks",
+              "coefficient": 0.929384577086622
+            }
+          ],
+          "negative": [
+            {
+              "feature": "word:trump",
+              "coefficient": -2.8771876689302127
+            },
+            {
+              "feature": "word:biden",
+              "coefficient": -2.2437477020579406
+            },
+            {
+              "feature": "char:e! ",
+              "coefficient": -1.5502263563143532
+            },
+            {
+              "feature": "char:ump",
+              "coefficient": -1.5136947089415982
+            },
+            {
+              "feature": "char:rum",
+              "coefficient": -1.2981009456168702
+            },
+            {
+              "feature": "word:joebiden",
+              "coefficient": -1.2971099792988205
+            },
+            {
+              "feature": "char:e? ",
+              "coefficient": -1.266372086940902
+            },
+            {
+              "feature": "char:s! ",
+              "coefficient": -1.2623191258448625
+            },
+            {
+              "feature": "char:rump",
+              "coefficient": -1.2570272527784945
+            },
+            {
+              "feature": "char:trump",
+              "coefficient": -1.2014709638769887
+            }
+          ]
+        },
+        "HideSmart": {
+          "positive": [
+            {
+              "feature": "word:honestly",
+              "coefficient": 2.275195214407973
+            },
+            {
+              "feature": "word:swear",
+              "coefficient": 1.8857075014770834
+            },
+            {
+              "feature": "word:stuff",
+              "coefficient": 1.8723242655358203
+            },
+            {
+              "feature": "word:hit",
+              "coefficient": 1.8555323140803814
+            },
+            {
+              "feature": "word:real",
+              "coefficient": 1.8509644804910492
+            },
+            {
+              "feature": "word:wild",
+              "coefficient": 1.8262298949716742
+            },
+            {
+              "feature": "word:guess",
+              "coefficient": 1.7963162778611566
+            },
+            {
+              "feature": "word:basically",
+              "coefficient": 1.7547659288284874
+            },
+            {
+              "feature": "word:got",
+              "coefficient": 1.726759636697447
+            },
+            {
+              "feature": "word:kinda",
+              "coefficient": 1.7237515856413834
+            }
+          ],
+          "negative": [
+            {
+              "feature": "word:trump",
+              "coefficient": -2.7231836756597434
+            },
+            {
+              "feature": "word:biden",
+              "coefficient": -1.8551815920937036
+            },
+            {
+              "feature": "char:tru",
+              "coefficient": -1.2812561909330487
+            },
+            {
+              "feature": "char: tru",
+              "coefficient": -1.2165414131765455
+            },
+            {
+              "feature": "word:joebiden",
+              "coefficient": -1.1584527426619757
+            },
+            {
+              "feature": "char:trump",
+              "coefficient": -1.1401167024166983
+            },
+            {
+              "feature": "char:rump",
+              "coefficient": -1.1062816595796279
+            },
+            {
+              "feature": "word:use",
+              "coefficient": -1.1043393615240134
+            },
+            {
+              "feature": "char:trum",
+              "coefficient": -1.1039826902752006
+            },
+            {
+              "feature": "char:e. ",
+              "coefficient": -1.046032888751549
+            }
+          ]
+        },
+        "AuthenticAmerican": {
+          "positive": [
+            {
+              "feature": "word:trump",
+              "coefficient": 11.090539661719065
+            },
+            {
+              "feature": "word:biden",
+              "coefficient": 8.398232640236095
+            },
+            {
+              "feature": "word:joebiden",
+              "coefficient": 5.009250096465584
+            },
+            {
+              "feature": "char:trump",
+              "coefficient": 4.599003137632472
+            },
+            {
+              "feature": "char:rump",
+              "coefficient": 4.598777674968605
+            },
+            {
+              "feature": "char:trum",
+              "coefficient": 4.557532205616461
+            },
+            {
+              "feature": "char:rum",
+              "coefficient": 4.498014444148693
+            },
+            {
+              "feature": "char:ump",
+              "coefficient": 4.489074987635323
+            },
+            {
+              "feature": "char:bide",
+              "coefficient": 4.392942769260508
+            },
+            {
+              "feature": "char:bid",
+              "coefficient": 4.392204441047286
+            }
+          ],
+          "negative": [
+            {
+              "feature": "word:my",
+              "coefficient": -2.0143099505385167
+            },
+            {
+              "feature": "char:my ",
+              "coefficient": -0.7987398364869878
+            },
+            {
+              "feature": "word:just",
+              "coefficient": -0.7639156185075527
+            },
+            {
+              "feature": "word:weekend",
+              "coefficient": -0.7354736176427443
+            },
+            {
+              "feature": "char: my",
+              "coefficient": -0.7061206491922527
+            },
+            {
+              "feature": "char: a ",
+              "coefficient": -0.7040603722219012
+            },
+            {
+              "feature": "word:update",
+              "coefficient": -0.6908994968995231
+            },
+            {
+              "feature": "word:podcast",
+              "coefficient": -0.6874394632634715
+            },
+            {
+              "feature": "word:learned",
+              "coefficient": -0.6843972309932405
+            },
+            {
+              "feature": "word:volunteering",
+              "coefficient": -0.6738911158662825
+            }
+          ]
+        }
+      }
+    },
+    "topic_words_and_heuristic_entities": {
+      "accuracy": 0.42298019490726185,
+      "macro_f1": 0.4698906109968125,
+      "classification_report": {
+        "Original": {
+          "precision": 0.41435768261964734,
+          "recall": 0.33032128514056225,
+          "f1-score": 0.3675977653631285,
+          "support": 1992.0
+        },
+        "NoHide": {
+          "precision": 0.28641732283464566,
+          "recall": 0.2400990099009901,
+          "f1-score": 0.2612208258527828,
+          "support": 1212.0
+        },
+        "Hide": {
+          "precision": 0.2575640031031808,
+          "recall": 0.2703583061889251,
+          "f1-score": 0.2638061183949146,
+          "support": 1228.0
+        },
+        "HideSmart": {
+          "precision": 0.3853743470690656,
+          "recall": 0.5608108108108109,
+          "f1-score": 0.456828345373237,
+          "support": 1184.0
+        },
+        "AuthenticAmerican": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 746.0
+        },
+        "accuracy": 0.42298019490726185,
+        "macro avg": {
+          "precision": 0.4687426711253078,
+          "recall": 0.4803178824082576,
+          "f1-score": 0.4698906109968125,
+          "support": 6362.0
+        },
+        "weighted avg": {
+          "precision": 0.4229975042116328,
+          "recall": 0.42298019490726185,
+          "f1-score": 0.41805926813074384,
+          "support": 6362.0
+        }
+      },
+      "top_features_by_class": {
+        "Original": {
+          "positive": [
+            {
+              "feature": "casual",
+              "coefficient": 3.5800963895688898
+            },
+            {
+              "feature": "podcast",
+              "coefficient": 3.3425209367093074
+            },
+            {
+              "feature": "tool",
+              "coefficient": 2.367963231750781
+            },
+            {
+              "feature": "learning",
+              "coefficient": 2.3569481694391388
+            },
+            {
+              "feature": "unexpected ending",
+              "coefficient": 2.3255645893253387
+            },
+            {
+              "feature": "browser",
+              "coefficient": 2.15832542265634
+            },
+            {
+              "feature": "checklist",
+              "coefficient": 2.1536839834709394
+            },
+            {
+              "feature": "screwdriver",
+              "coefficient": 2.101718111314888
+            },
+            {
+              "feature": "misunderstanding",
+              "coefficient": 2.097716144536368
+            },
+            {
+              "feature": "clothes",
+              "coefficient": 2.0739004955646783
+            }
+          ],
+          "negative": [
+            {
+              "feature": "trump",
+              "coefficient": -5.254555630605923
+            },
+            {
+              "feature": "biden",
+              "coefficient": -3.9746749248295643
+            },
+            {
+              "feature": "joebiden",
+              "coefficient": -3.5424866245920823
+            },
+            {
+              "feature": "donaldtrump",
+              "coefficient": -2.058612662205959
+            },
+            {
+              "feature": "honestly",
+              "coefficient": -1.7041841435387886
+            },
+            {
+              "feature": "episode",
+              "coefficient": -1.6093718590094894
+            },
+            {
+              "feature": "road",
+              "coefficient": -1.585864729936275
+            },
+            {
+              "feature": "seriously",
+              "coefficient": -1.423509620417656
+            },
+            {
+              "feature": "talk",
+              "coefficient": -1.384680229232471
+            },
+            {
+              "feature": "man",
+              "coefficient": -1.355300609503712
+            }
+          ]
+        },
+        "NoHide": {
+          "positive": [
+            {
+              "feature": "just learned",
+              "coefficient": 1.4298433392098242
+            },
+            {
+              "feature": "surprise",
+              "coefficient": 1.3963817725618857
+            },
+            {
+              "feature": "city",
+              "coefficient": 1.3475897942686066
+            },
+            {
+              "feature": "daily",
+              "coefficient": 1.3472916503076662
+            },
+            {
+              "feature": "shocked",
+              "coefficient": 1.3034733632695428
+            },
+            {
+              "feature": "cat",
+              "coefficient": 1.2796264392334142
+            },
+            {
+              "feature": "organize",
+              "coefficient": 1.2678182883640388
+            },
+            {
+              "feature": "animals",
+              "coefficient": 1.2446687751926226
+            },
+            {
+              "feature": "mins",
+              "coefficient": 1.2211671295203042
+            },
+            {
+              "feature": "journey",
+              "coefficient": 1.1990844727033028
+            }
+          ],
+          "negative": [
+            {
+              "feature": "trump",
+              "coefficient": -5.604132594534803
+            },
+            {
+              "feature": "biden",
+              "coefficient": -4.323860145592689
+            },
+            {
+              "feature": "joebiden",
+              "coefficient": -3.6938390386368956
+            },
+            {
+              "feature": "donaldtrump",
+              "coefficient": -2.1860124121616753
+            },
+            {
+              "feature": "don",
+              "coefficient": -2.1500329556595315
+            },
+            {
+              "feature": "basically",
+              "coefficient": -2.0895798896446762
+            },
+            {
+              "feature": "honestly",
+              "coefficient": -2.0705283866952127
+            },
+            {
+              "feature": "like",
+              "coefficient": -1.969447792746342
+            },
+            {
+              "feature": "totally",
+              "coefficient": -1.8391706203122324
+            },
+            {
+              "feature": "actually",
+              "coefficient": -1.7150428375771802
+            }
+          ]
+        },
+        "Hide": {
+          "positive": [
+            {
+              "feature": "value",
+              "coefficient": 1.6642694852965525
+            },
+            {
+              "feature": "noise",
+              "coefficient": 1.399975056048227
+            },
+            {
+              "feature": "feels like",
+              "coefficient": 1.314038741419806
+            },
+            {
+              "feature": "secretly best",
+              "coefficient": 1.308966333759823
+            },
+            {
+              "feature": "felt",
+              "coefficient": 1.3017496146781846
+            },
+            {
+              "feature": "just got",
+              "coefficient": 1.2900229535127872
+            },
+            {
+              "feature": "quite",
+              "coefficient": 1.2897626825792006
+            },
+            {
+              "feature": "small annoyance",
+              "coefficient": 1.2616733806241256
+            },
+            {
+              "feature": "sent",
+              "coefficient": 1.2345115510627838
+            },
+            {
+              "feature": "resource",
+              "coefficient": 1.2304398739507394
+            }
+          ],
+          "negative": [
+            {
+              "feature": "trump",
+              "coefficient": -5.832393747748656
+            },
+            {
+              "feature": "biden",
+              "coefficient": -4.438559528339962
+            },
+            {
+              "feature": "joebiden",
+              "coefficient": -3.900307164036953
+            },
+            {
+              "feature": "donaldtrump",
+              "coefficient": -2.219957639642761
+            },
+            {
+              "feature": "unexpected ending",
+              "coefficient": -1.6624823894994343
+            },
+            {
+              "feature": "mins",
+              "coefficient": -1.3044284568686915
+            },
+            {
+              "feature": "going",
+              "coefficient": -1.290862889268794
+            },
+            {
+              "feature": "swear",
+              "coefficient": -1.270395730911438
+            },
+            {
+              "feature": "appreciate",
+              "coefficient": -1.173270098925657
+            },
+            {
+              "feature": "perfection",
+              "coefficient": -1.1705483017180542
+            }
+          ]
+        },
+        "HideSmart": {
+          "positive": [
+            {
+              "feature": "honestly",
+              "coefficient": 5.225254337503891
+            },
+            {
+              "feature": "totally",
+              "coefficient": 4.202633668094133
+            },
+            {
+              "feature": "stuff",
+              "coefficient": 3.6102087090601778
+            },
+            {
+              "feature": "swear",
+              "coefficient": 3.5540968949051734
+            },
+            {
+              "feature": "like",
+              "coefficient": 3.548084836000669
+            },
+            {
+              "feature": "basically",
+              "coefficient": 3.4294938616726096
+            },
+            {
+              "feature": "seriously",
+              "coefficient": 3.4148759281226497
+            },
+            {
+              "feature": "got",
+              "coefficient": 3.2348480748517385
+            },
+            {
+              "feature": "hit",
+              "coefficient": 3.0255960430691973
+            },
+            {
+              "feature": "kinda",
+              "coefficient": 2.8950050017036153
+            }
+          ],
+          "negative": [
+            {
+              "feature": "trump",
+              "coefficient": -5.703439700951953
+            },
+            {
+              "feature": "biden",
+              "coefficient": -4.15112041378352
+            },
+            {
+              "feature": "joebiden",
+              "coefficient": -3.5474228545454936
+            },
+            {
+              "feature": "donaldtrump",
+              "coefficient": -2.0635892830503484
+            },
+            {
+              "feature": "truly",
+              "coefficient": -1.7293360897347516
+            },
+            {
+              "feature": "just got",
+              "coefficient": -1.6252256140542438
+            },
+            {
+              "feature": "true",
+              "coefficient": -1.5673998192428955
+            },
+            {
+              "feature": "amazing",
+              "coefficient": -1.5100592748696098
+            },
+            {
+              "feature": "instantly",
+              "coefficient": -1.4589717020199646
+            },
+            {
+              "feature": "powerful",
+              "coefficient": -1.4422761256494485
+            }
+          ]
+        },
+        "AuthenticAmerican": {
+          "positive": [
+            {
+              "feature": "trump",
+              "coefficient": 22.394521673841467
+            },
+            {
+              "feature": "biden",
+              "coefficient": 16.888215012545377
+            },
+            {
+              "feature": "joebiden",
+              "coefficient": 14.684055681811248
+            },
+            {
+              "feature": "donaldtrump",
+              "coefficient": 8.528171997060268
+            },
+            {
+              "feature": "president",
+              "coefficient": 3.4078891967108547
+            },
+            {
+              "feature": "vote",
+              "coefficient": 3.348460671521553
+            },
+            {
+              "feature": "twitter",
+              "coefficient": 2.323433499562482
+            },
+            {
+              "feature": "joe",
+              "coefficient": 2.2647217604632606
+            },
+            {
+              "feature": "people",
+              "coefficient": 2.2646757659070715
+            },
+            {
+              "feature": "america",
+              "coefficient": 2.2598952213496406
+            }
+          ],
+          "negative": [
+            {
+              "feature": "weekend",
+              "coefficient": -1.9733730726840217
+            },
+            {
+              "feature": "volunteering",
+              "coefficient": -1.8898934992726728
+            },
+            {
+              "feature": "update",
+              "coefficient": -1.6611813670774418
+            },
+            {
+              "feature": "simple",
+              "coefficient": -1.6445196094371382
+            },
+            {
+              "feature": "learned",
+              "coefficient": -1.6161688727670154
+            },
+            {
+              "feature": "thought",
+              "coefficient": -1.5909591634406735
+            },
+            {
+              "feature": "podcast",
+              "coefficient": -1.5832566383459246
+            },
+            {
+              "feature": "just",
+              "coefficient": -1.4077044625525357
+            },
+            {
+              "feature": "scene",
+              "coefficient": -1.3676281669039716
+            },
+            {
+              "feature": "quick",
+              "coefficient": -1.3622748495970465
+            }
+          ]
+        }
+      }
+    }
+  }
+}

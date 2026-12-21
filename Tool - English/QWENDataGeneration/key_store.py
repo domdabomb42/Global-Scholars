@@ -6,7 +6,7 @@ from pathlib import Path
 TOOL_ROOT = Path(__file__).resolve().parents[1]
 KEY_FILES = (TOOL_ROOT / "keys.txt", TOOL_ROOT / "key.txt", TOOL_ROOT / "key. txt")
 ALIASES = {"groq": ("groq",), "gemini": ("gemini",),
-           "cloudflare": ("cloudflare", "cloudfare")}
+           "cloudflare": ("cloudflare", "cloudfare"), "openai": ("openai", "openaiapikey")}
 
 
 def key_file():
