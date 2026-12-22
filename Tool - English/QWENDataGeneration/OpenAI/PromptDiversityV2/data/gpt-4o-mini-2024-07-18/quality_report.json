@@ -6,134 +6,15 @@
     "Original": 250
   },
   "duplicate_ids": 0,
-  "leakage_sources": [
-    {
-      "path": "data\\Hide\\tweets.jsonl",
-      "rows": 850
-    },
-    {
-      "path": "data\\HideSmart\\tweets.jsonl",
-      "rows": 850
-    },
-    {
-      "path": "data\\NoHide\\tweets.jsonl",
-      "rows": 850
-    },
-    {
-      "path": "data\\Original\\tweets.jsonl",
-      "rows": 850
-    },
-    {
-      "path": "data\\splits\\train.jsonl",
-      "rows": 2800
-    },
-    {
-      "path": "data\\splits\\validation.jsonl",
-      "rows": 600
-    },
-    {
-      "path": "Gemini\\data\\Hide\\tweets.jsonl",
-      "rows": 830
-    },
-    {
-      "path": "Gemini\\data\\HideSmart\\tweets.jsonl",
-      "rows": 810
-    },
-    {
-      "path": "Gemini\\data\\NoHide\\tweets.jsonl",
-      "rows": 830
-    },
-    {
-      "path": "Gemini\\data\\Original\\tweets.jsonl",
-      "rows": 830
-    },
-    {
-      "path": "Gemini\\data\\partial_splits\\train.jsonl",
-      "rows": 2700
-    },
-    {
-      "path": "Gemini\\data\\partial_splits\\validation.jsonl",
-      "rows": 600
-    },
-    {
-      "path": "Groq\\PromptDiversityV2\\data\\Hide\\tweets.jsonl",
-      "rows": 840
-    },
-    {
-      "path": "Groq\\PromptDiversityV2\\data\\HideSmart\\tweets.jsonl",
-      "rows": 840
-    },
-    {
-      "path": "Groq\\PromptDiversityV2\\data\\NoHide\\tweets.jsonl",
-      "rows": 840
-    },
-    {
-      "path": "Groq\\PromptDiversityV2\\data\\Original\\tweets.jsonl",
-      "rows": 840
-    },
-    {
-      "path": "Groq\\PromptDiversityV2\\data\\splits\\all.jsonl",
-      "rows": 3360
-    },
-    {
-      "path": "Groq\\PromptDiversityV2\\data\\splits\\all_4300.jsonl",
-      "rows": 3360
-    },
-    {
-      "path": "Groq\\PromptDiversityV2\\data\\splits\\train.jsonl",
-      "rows": 2720
-    },
-    {
-      "path": "Groq\\PromptDiversityV2\\data\\splits\\validation.jsonl",
-      "rows": 640
-    },
-    {
-      "path": "PromptDiversityV2\\data\\primaryEnglish\\Hide\\tweets.jsonl",
-      "rows": 4200
-    },
-    {
-      "path": "PromptDiversityV2\\data\\primaryEnglish\\HideSmart\\tweets.jsonl",
-      "rows": 4200
-    },
-    {
-      "path": "PromptDiversityV2\\data\\primaryEnglish\\NoHide\\tweets.jsonl",
-      "rows": 4200
-    },
-    {
-      "path": "PromptDiversityV2\\data\\primaryEnglish\\Original\\tweets.jsonl",
-      "rows": 8400
-    },
-    {
-      "path": "smokeTests\\data\\Hide\\tweets.jsonl",
-      "rows": 20
-    },
-    {
-      "path": "smokeTests\\data\\HideSmart\\tweets.jsonl",
-      "rows": 20
-    },
-    {
-      "path": "smokeTests\\data\\NoHide\\tweets.jsonl",
-      "rows": 20
-    },
-    {
-      "path": "smokeTests\\data\\Original\\tweets.jsonl",
-      "rows": 20
-    },
-    {
-      "path": "smokeTests\\data\\splits\\train.jsonl",
-      "rows": 40
-    },
-    {
-      "path": "smokeTests\\data\\splits\\validation.jsonl",
-      "rows": 40
-    }
+  "leakage_sources": [],
+  "manifest_sha256": "b01e46088c24e7e30c508cd621d914b0fd5970e39e6fac7dd5112129b09ec4fe",
+  "missing_leakage_checks": [
+    "No existing train/validation JSONL rows found"
   ],
-  "manifest_sha256": "d026ae8588f2e32323e580e9ec3fd47589908a0d1506148912452c3ba75bccd0",
-  "missing_leakage_checks": [],
-  "rejected_generations": 54,
+  "rejected_generations": 46,
   "rejection_reasons": {
-    "duplicate": 12,
-    "near_duplicate": 42
+    "duplicate": 1,
+    "near_duplicate": 45
   },
   "rows": 1000,
   "within_model_duplicates": 0

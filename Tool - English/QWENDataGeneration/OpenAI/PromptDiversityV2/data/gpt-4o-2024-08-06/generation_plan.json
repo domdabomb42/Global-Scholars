@@ -1009,7 +1009,7 @@
   },
   "endpoint": "chat.completions",
   "generator": "OpenAI",
-  "manifest_sha256": "d026ae8588f2e32323e580e9ec3fd47589908a0d1506148912452c3ba75bccd0",
+  "manifest_sha256": "b01e46088c24e7e30c508cd621d914b0fd5970e39e6fac7dd5112129b09ec4fe",
   "model": "gpt-4o-2024-08-06",
   "plan_version": 1,
   "request_parameters": {

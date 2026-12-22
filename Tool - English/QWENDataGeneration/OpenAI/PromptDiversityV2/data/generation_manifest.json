@@ -10004,7 +10004,7 @@
   "class_instructions_canonical_sha256": "3b6ad645b0333c0d1c9a1c96d6fddb6bc2d3c1d45e77a9021530280795895f09",
   "class_instructions_file_sha256": "05b478a8843dfae03f173180af9605fb2d119187cf4af25b214d28b89267b325",
   "manifest_version": 1,
-  "prompt_builder_sha256": "660ee20dc44ea806c973eb207a8f4f6c83d601792072fcea5fae5a87387335ab",
+  "prompt_builder_sha256": "ed6da8e24e68a6fa6f647fa7cc385db8fa1e06867cd80833884bb848ab5056b4",
   "seed": 42,
   "workbook_sha256": "d2a9004c9320bfb4db164a60623bd54321005070738d890858ffa54669d4da30"
 }
